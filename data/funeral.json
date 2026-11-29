@@ -6905,6 +6905,11 @@
     "dcGubun": "TCM1200099"
   },
   {
+    "deadId": "1671976",
+    "deadName": "우쌍이",
+    "dcGubun": "TCM1200001"
+  },
+  {
     "deadId": "1671992",
     "deadName": "신숙갑",
     "dcGubun": "TCM1200001"
@@ -6913,5 +6918,15 @@
     "deadId": "1671993",
     "deadName": "박기범",
     "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1671994",
+    "deadName": "김송하",
+    "dcGubun": "TCM1200001"
+  },
+  {
+    "deadId": "1672007",
+    "deadName": "오기석",
+    "dcGubun": "TCM1200001"
   }
 ]
