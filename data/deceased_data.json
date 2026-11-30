@@ -194628,17 +194628,17 @@
     "retDate": null
   },
   {
-    "deadId": "1672042",
-    "strDate": "2026-12-01",
-    "ensNo": null,
-    "deadName": "변방우",
-    "retDate": null
-  },
-  {
     "deadId": "1672016",
     "strDate": "2026-12-01",
     "ensNo": "1추모의집-64실-개인단-23081",
     "deadName": "심경섭",
+    "retDate": null
+  },
+  {
+    "deadId": "1672042",
+    "strDate": "2026-12-01",
+    "ensNo": "1추모의집-64실-개인단-23082",
+    "deadName": "변방우",
     "retDate": null
   }
 ]
