@@ -194628,13 +194628,6 @@
     "retDate": null
   },
   {
-    "deadId": "1671998",
-    "strDate": "2026-12-01",
-    "ensNo": null,
-    "deadName": "이원우",
-    "retDate": null
-  },
-  {
     "deadId": "1671953",
     "strDate": "2026-12-01",
     "ensNo": "1추모의집-24실-개인단-07575",
@@ -194653,6 +194646,13 @@
     "strDate": "2026-12-01",
     "ensNo": "1추모의집-64실-개인단-23082",
     "deadName": "변방우",
+    "retDate": null
+  },
+  {
+    "deadId": "1671998",
+    "strDate": "2026-12-01",
+    "ensNo": "1추모의집-64실-개인단-23083",
+    "deadName": "이원우",
     "retDate": null
   }
 ]
