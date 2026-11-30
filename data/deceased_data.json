@@ -87245,7 +87245,7 @@
     "strDate": "2020-06-11",
     "ensNo": "1추모의집-35실-개인단-12322",
     "deadName": "권용부",
-    "retDate": null
+    "retDate": "2026-12-01"
   },
   {
     "deadId": "1465383",
@@ -194625,6 +194625,20 @@
     "strDate": "2026-11-30",
     "ensNo": "1추모의집-64실-개인단-23080",
     "deadName": "이세철",
+    "retDate": null
+  },
+  {
+    "deadId": "1465382",
+    "strDate": "2026-12-01",
+    "ensNo": "1추모의집-01실-부부단-00202",
+    "deadName": "권용부",
+    "retDate": null
+  },
+  {
+    "deadId": "1671991",
+    "strDate": "2026-12-01",
+    "ensNo": "1추모의집-01실-부부단-00202",
+    "deadName": "박태임",
     "retDate": null
   },
   {
