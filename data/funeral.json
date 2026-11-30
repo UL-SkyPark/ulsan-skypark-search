@@ -6930,8 +6930,18 @@
     "dcGubun": "TCM1200001"
   },
   {
+    "deadId": "1672000",
+    "deadName": "고영춘",
+    "dcGubun": "TCM1200001"
+  },
+  {
     "deadId": "1672007",
     "deadName": "오기석",
     "dcGubun": "TCM1200003"
+  },
+  {
+    "deadId": "1672008",
+    "deadName": "배종언",
+    "dcGubun": "TCM1200001"
   }
 ]
