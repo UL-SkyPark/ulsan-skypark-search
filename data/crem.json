@@ -187,17 +187,17 @@
       "burnDate": 1796137200000,
       "burnChasu": "03",
       "burnNo": "05",
-      "burnStatus": "3",
+      "burnStatus": "8",
       "burnStrTime": "09:34",
-      "burnEndTime": null,
+      "burnEndTime": "11:03",
       "waitRoom": "205",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "8",
+        "name": "화장 종료",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "8"
         }
       },
       "id": {
@@ -709,6 +709,54 @@
     "id": {
       "cremDate": 1796137200000,
       "cremSeq": 20
+    }
+  },
+  {
+    "cremDate": "2026-12-02",
+    "cremSeq": 21,
+    "objt": "A001",
+    "burnDate": 1796137200000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1672058,
+    "thedead": {
+      "deadId": 1672058,
+      "deadName": "정태원",
+      "id": 1672058,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600010",
+    "hwaBrazier": {
+      "burnDate": 1796137200000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796137200000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600010",
+      "name": "시설내자연장",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600010"
+      }
+    },
+    "id": {
+      "cremDate": 1796137200000,
+      "cremSeq": 21
     }
   },
   {
