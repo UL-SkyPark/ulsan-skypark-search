@@ -182683,7 +182683,7 @@
     "strDate": "2026-02-27",
     "ensNo": "1추모의집-10실-개인단-02182",
     "deadName": "김해윤",
-    "retDate": null
+    "retDate": "2026-12-02"
   },
   {
     "deadId": "1653297",
@@ -185133,7 +185133,7 @@
     "strDate": "2026-04-25",
     "ensNo": "1추모의집-10실-개인단-02181",
     "deadName": "오재익",
-    "retDate": null
+    "retDate": "2026-12-02"
   },
   {
     "deadId": "1655248",
@@ -194716,6 +194716,20 @@
     "strDate": "2026-12-02",
     "ensNo": "1추모의집-09실-부부단-02047",
     "deadName": "유종군",
+    "retDate": null
+  },
+  {
+    "deadId": "1653282",
+    "strDate": "2026-12-02",
+    "ensNo": "1추모의집-09실-부부단-02048",
+    "deadName": "김해윤",
+    "retDate": null
+  },
+  {
+    "deadId": "1655225",
+    "strDate": "2026-12-02",
+    "ensNo": "1추모의집-09실-부부단-02048",
+    "deadName": "오재익",
     "retDate": null
   },
   {
