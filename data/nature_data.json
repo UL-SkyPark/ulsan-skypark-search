@@ -68156,13 +68156,19 @@
   {
     "natDate": "2026-12-03",
     "natNo": null,
-    "deadId": "1672095",
-    "deadName": "심용호"
+    "deadId": "1672072",
+    "deadName": "전부오"
   },
   {
     "natDate": "2026-12-03",
     "natNo": "잔디장-2-11-0077",
     "deadId": "1672084",
     "deadName": "배말엽"
+  },
+  {
+    "natDate": "2026-12-03",
+    "natNo": "잔디장-2-11-0078",
+    "deadId": "1672095",
+    "deadName": "심용호"
   }
 ]
