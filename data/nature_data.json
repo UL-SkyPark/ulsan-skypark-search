@@ -68156,8 +68156,12 @@
   {
     "natDate": "2026-12-03",
     "natNo": null,
-    "deadId": "1672150",
-    "deadName": "test"
+    "deadId": [
+      "1672150"
+    ],
+    "deadName": [
+      "test"
+    ]
   },
   {
     "natDate": "2026-12-03",
