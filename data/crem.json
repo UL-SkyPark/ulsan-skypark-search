@@ -953,54 +953,6 @@
   },
   {
     "cremDate": "2026-12-03",
-    "cremSeq": 26,
-    "objt": "B001",
-    "burnDate": 1796223600000,
-    "burnNo": null,
-    "burnChasu": null,
-    "deadId": 1672150,
-    "thedead": {
-      "deadId": 1672150,
-      "deadName": "test",
-      "id": 1672150,
-      "new": false
-    },
-    "applId": "*******",
-    "scatterPlace": "TMC0600099",
-    "hwaBrazier": {
-      "burnDate": 1796223600000,
-      "burnChasu": null,
-      "burnNo": null,
-      "burnStatus": null,
-      "burnStrTime": null,
-      "burnEndTime": null,
-      "waitRoom": null,
-      "burnStatusCode": null,
-      "id": {
-        "burnDate": 1796223600000,
-        "burnChasu": null,
-        "burnNo": null
-      }
-    },
-    "objtCode": "B001",
-    "objtName": "개장유골",
-    "burnChasuName": null,
-    "scatterPlaceCode": {
-      "basicCd": "TMC06",
-      "code": "TMC0600099",
-      "name": "반출",
-      "id": {
-        "basicCd": "TMC06",
-        "code": "TMC0600099"
-      }
-    },
-    "id": {
-      "cremDate": 1796223600000,
-      "cremSeq": 26
-    }
-  },
-  {
-    "cremDate": "2026-12-03",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1796223600000,
