@@ -169908,7 +169908,7 @@
     "strDate": "2025-06-09",
     "ensNo": "1추모의집-60실-개인단-20800",
     "deadName": "진종대",
-    "retDate": null
+    "retDate": "2026-12-03"
   },
   {
     "deadId": "1477192",
@@ -194796,17 +194796,24 @@
     "retDate": null
   },
   {
-    "deadId": "1672055",
+    "deadId": "1477190",
     "strDate": "2026-12-03",
-    "ensNo": "1추모의집-64실-개인단-23093",
-    "deadName": "구종대",
+    "ensNo": "1추모의집-09실-부부단-02050",
+    "deadName": "진종대",
     "retDate": null
   },
   {
     "deadId": "1672157",
     "strDate": "2026-12-03",
-    "ensNo": "1추모의집-64실-개인단-23094",
+    "ensNo": "1추모의집-09실-부부단-02050",
     "deadName": "성영숙",
+    "retDate": null
+  },
+  {
+    "deadId": "1672055",
+    "strDate": "2026-12-03",
+    "ensNo": "1추모의집-64실-개인단-23093",
+    "deadName": "구종대",
     "retDate": null
   }
 ]
