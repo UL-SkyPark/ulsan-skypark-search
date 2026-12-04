@@ -194819,7 +194819,7 @@
   {
     "deadId": "1672186",
     "strDate": "2026-12-04",
-    "ensNo": null,
+    "ensNo": "1추모의집-11실-무연고-02808",
     "deadName": "성명불상",
     "retDate": null
   },
@@ -194870,6 +194870,13 @@
     "strDate": "2026-12-04",
     "ensNo": "1추모의집-64실-개인단-23098",
     "deadName": "정길자",
+    "retDate": null
+  },
+  {
+    "deadId": "1672134",
+    "strDate": "2026-12-04",
+    "ensNo": "1추모의집-64실-개인단-23099",
+    "deadName": "김옥례",
     "retDate": null
   }
 ]
