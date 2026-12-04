@@ -6995,8 +6995,18 @@
     "dcGubun": "TCM1200002"
   },
   {
+    "deadId": "1672134",
+    "deadName": "김옥례",
+    "dcGubun": "TCM1200001"
+  },
+  {
     "deadId": "1672174",
     "deadName": "김현희",
     "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1672186",
+    "deadName": "성명불상",
+    "dcGubun": "TCM1200099"
   }
 ]
