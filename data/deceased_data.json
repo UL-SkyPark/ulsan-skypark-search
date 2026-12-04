@@ -194817,13 +194817,6 @@
     "retDate": null
   },
   {
-    "deadId": "1672104",
-    "strDate": "2026-12-04",
-    "ensNo": null,
-    "deadName": "정길자",
-    "retDate": null
-  },
-  {
     "deadId": "1672057",
     "strDate": "2026-12-04",
     "ensNo": "1추모의집-20실-개인단-06268",
@@ -194863,6 +194856,13 @@
     "strDate": "2026-12-04",
     "ensNo": "1추모의집-64실-개인단-23097",
     "deadName": "박선영",
+    "retDate": null
+  },
+  {
+    "deadId": "1672104",
+    "strDate": "2026-12-04",
+    "ensNo": "1추모의집-64실-개인단-23098",
+    "deadName": "정길자",
     "retDate": null
   }
 ]
