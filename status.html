@@ -439,29 +439,35 @@
       flex-wrap: nowrap;
     }
 
-    .nameWrap{
+    .nameWrap, .namePerson{
       display: inline-flex;
       align-items: center;
       gap: calc(3px * var(--scale-ui));
       min-width: 0;
       max-width: 100%;
+    }
+
+    .nameWrap{
       flex: 0 1 auto;
       width: fit-content;
       flex-wrap: wrap;
     }
 
     .nameText{
-      font-weight: 950;
-      color: rgba(15,23,42,.92);
-      font-size: var(--fs-lg);
-      line-height: calc(1.18 * var(--scale-lh));
-      letter-spacing: var(--ls-base);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       min-width: 0;
       max-width: 100%;
       flex: 0 1 auto;
+    }
+
+    .nameLine .nameText{
+      font-weight: 950;
+      color: rgba(15,23,42,.92);
+      font-size: var(--fs-lg);
+      line-height: calc(1.18 * var(--scale-lh));
+      letter-spacing: var(--ls-base);
     }
 
     .tag{
@@ -2321,28 +2327,20 @@
 
       const raw = await fetchJson(DATA_URLS.funeral, force);
       const arr = Array.isArray(raw) ? raw : [];
-      const byId = new Map();
-      const byName = new Map();
+      const map = new Map();
 
       for (const r of arr){
         const id = toTrimmedString(r?.deadId);
-        const deadName = toTrimmedString(r?.deadName);
-        const record = {
-          deadId: id,
-          deadName,
-          dcGubun: toTrimmedString(r?.dcGubun)
-        };
+        const nameKey = normNameKey(r?.deadName);
+        const code = toTrimmedString(r?.dcGubun);
+        if (!id || id === '-' || !nameKey || nameKey === '-' || !code) continue;
 
-        if (id) byId.set(id, record);
-
-        const nameKey = normNameKey(deadName);
-        if (nameKey && !byName.has(nameKey)){
-          byName.set(nameKey, record);
-        }
+        const label = code === 'TCM1200099' ? TAG_LABEL.orphan : TAG_LABEL.self;
+        map.set(id, { nameKey, label });
       }
 
-      state.funeralMapCache = { byId, byName };
-      return state.funeralMapCache;
+      state.funeralMapCache = map;
+      return map;
     }
 
     function warmCachesSoon(){
@@ -2656,29 +2654,14 @@
       const entries = [];
 
       for (const r of raws){
-        const deadIds = Array.isArray(r?.deadId)
-          ? r.deadId
-          : (r?.deadId != null && String(r.deadId).trim() !== '' ? [r.deadId] : []);
+        const rawName = r?.deadName ?? r?.deadname ?? r?.deceasedName;
+        const deadIds = Array.isArray(r?.deadId) ? r.deadId : [r?.deadId];
+        const deadNames = Array.isArray(rawName) ? rawName : [rawName];
 
-        const deadNames = Array.isArray(r?.deadName)
-          ? r.deadName
-          : (r?.deadName != null && String(r.deadName).trim() !== '' ? [r.deadName] : []);
-
-        if (deadIds.length){
-          for (let i = 0; i < deadIds.length; i++){
-            entries.push({
-              deadId: String(deadIds[i] ?? '').trim(),
-              deadName: String(deadNames[i] ?? '').trim()
-            });
-          }
-          continue;
-        }
-
-        const singleDeadId = String(r?.deadId ?? '').trim();
-        const singleDeadName = String(r?.deadName ?? r?.deadname ?? r?.deceasedName ?? '').trim();
-
-        if (singleDeadId || singleDeadName){
-          entries.push({ deadId: singleDeadId, deadName: singleDeadName });
+        for (let i = 0; i < Math.max(deadIds.length, deadNames.length); i++){
+          const deadId = toTrimmedString(deadIds[i]);
+          const deadName = toTrimmedString(deadNames[i]);
+          if (deadId || deadName) entries.push({ deadId, deadName });
         }
       }
 
@@ -2762,56 +2745,26 @@
       });
     }
 
-    function nameKeySetFromDisplay(displayName){
-      const parts = String(displayName ?? '').split('/').map(x => normNameKey(x));
-      const set = new Set();
-      for (const p of parts){ if (p) set.add(p); }
-      return set;
-    }
+    function funeralBadgesByName(item, funeralMap){
+      const labels = new Map();
+      if (!funeralMap) return labels;
 
-    function getFuneralRecord(funeralMap, entry){
-      if (!funeralMap || !entry) return null;
+      for (const { deadId, deadName } of deceasedEntries(item)){
+        const nameKey = normNameKey(deadName);
+        if (!nameKey) continue;
 
-      const id = String(entry.deadId ?? '').trim();
-      const deadName = String(entry.deadName ?? '').trim();
+        const record = funeralMap.get(deadId);
+        const label = record?.nameKey === nameKey ? record.label : null;
 
-      if (funeralMap instanceof Map){
-        return id ? (funeralMap.get(id) || null) : null;
-      }
-
-      if (id && funeralMap.byId instanceof Map){
-        const rec = funeralMap.byId.get(id);
-        if (rec) return rec;
-      }
-
-      const nameKey = normNameKey(deadName);
-      if (nameKey && funeralMap.byName instanceof Map){
-        return funeralMap.byName.get(nameKey) || null;
-      }
-
-      return null;
-    }
-
-    function funeralBadgeLabelForItem(item, displayName, funeralMap){
-      if (!funeralMap) return null;
-
-      const entries = deceasedEntries(item);
-      if (!entries.length) return null;
-
-      let hasSelf = false;
-
-      for (const entry of entries){
-        const rec = getFuneralRecord(funeralMap, entry);
-        if (!rec) continue;
-
-        if (String(rec.dcGubun ?? '').trim() === 'TCM1200099'){
-          return TAG_LABEL.orphan;
+        // Grouped rows can collapse people with the same name into one label.
+        if (labels.has(nameKey) && labels.get(nameKey) !== label){
+          labels.set(nameKey, null);
+        } else {
+          labels.set(nameKey, label);
         }
-
-        hasSelf = true;
       }
 
-      return hasSelf ? TAG_LABEL.self : null;
+      return labels;
     }
 
     function hasAdvanceRemark(item){
@@ -2828,16 +2781,6 @@
 
         return remarks.some(value => String(value ?? '').includes(TAG_LABEL.advance));
       });
-    }
-
-    function badgeLabelsForItem(item, displayName, funeralMap, mode){
-      if (mode === 'ret') return [];
-
-      const labels = [];
-      const funeralLabel = funeralBadgeLabelForItem(item, displayName, funeralMap);
-      if (funeralLabel) labels.push(funeralLabel);
-      if (hasAdvanceRemark(item)) labels.push(TAG_LABEL.advance);
-      return labels;
     }
 
     function calcCounts(src, data, iso){
@@ -2911,11 +2854,21 @@
       return `<span class="${cls}">${esc(label)}</span>`;
     }
 
-    function badgesHTML(labels){
-      return (Array.isArray(labels) ? labels : [labels])
-        .filter(Boolean)
-        .map(badgeHTML)
-        .join('');
+    function deceasedNamesHTML(item, displayName, funeralMap, mode){
+      const plainName = `<span class="nameText">${esc(displayName)}</span>`;
+      if (mode === 'ret') return plainName;
+
+      const labels = funeralBadgesByName(item, funeralMap);
+      const advanceBadge = hasAdvanceRemark(item) ? badgeHTML(TAG_LABEL.advance) : '';
+      if (![...labels.values()].some(Boolean)) return plainName + advanceBadge;
+
+      const names = displayName.split(' / ').map(name => {
+        const nameHTML = `<span class="nameText">${esc(name)}</span>`;
+        const badge = badgeHTML(labels.get(normNameKey(name)));
+        return badge ? `<span class="namePerson">${nameHTML}${badge}</span>` : nameHTML;
+      }).join('<span class="nameText"> / </span>');
+
+      return names + advanceBadge;
     }
 
     function leftCls(src, mode, status){
@@ -3046,8 +2999,7 @@
       const status = getItemStatus(item, selected);
       const displayId = getDisplayId(item);
       const displayName = getDisplayName(item);
-      const badgeLabels = badgeLabelsForItem(item, displayName, funeralMap, mode);
-      const tags = badgesHTML(badgeLabels);
+      const namesHTML = deceasedNamesHTML(item, displayName, funeralMap, mode);
       const cremInfoHtml = cremLinesHTML(item, cremMap, mode);
 
       return `
@@ -3061,8 +3013,7 @@
                     <div class="no">${esc(displayId)}</div>
                     <div class="nameLine">
                       <div class="nameWrap" title="${esc(displayName)}">
-                        <span class="nameText">${esc(displayName)}</span>
-                        ${tags}
+                        ${namesHTML}
                       </div>
                     </div>
                   </div>
@@ -3276,15 +3227,6 @@
       updateHeaderMeta();
     }
 
-    function buildModalNameHTML(displayName, badgeLabels){
-      return `
-        <span style="display:inline-flex;align-items:center;gap:3px;min-width:0;max-width:100%;width:fit-content;flex-wrap:wrap;">
-          <span style="min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(displayName)}</span>
-          ${badgesHTML(badgeLabels)}
-        </span>
-      `;
-    }
-
     function buildCremModalFields(group){
       const persons = (group.records || []).map(r => ({
         name: cremDeadNameOf(r),
@@ -3317,20 +3259,21 @@
 
       const displayName = getDisplayName(item);
       const mode = isRetModal ? 'ret' : 'recv';
-      const badgeLabels = badgeLabelsForItem(item, displayName, state.funeralMapCache, mode);
+      const namesHTML = deceasedNamesHTML(item, displayName, state.funeralMapCache, mode);
+      const nameField = kvHTML('고인명', `<span class="nameWrap">${namesHTML}</span>`);
 
       let html = '';
 
       if (state.currentSource === FACILITY.house.key){
         html += kv('안치일자', item.strDate ?? '-');
-        html += kvHTML('고인명', buildModalNameHTML(displayName, badgeLabels));
+        html += nameField;
 
         const rdISO = normISO(pickRetDate(item));
         const rdRaw = pickRetDate(item);
         if (rdISO) html += kv('반환일자', String(rdRaw ?? rdISO));
       } else {
         html += kv('안장일자', item.natDate ?? '-');
-        html += kvHTML('고인명', buildModalNameHTML(displayName, badgeLabels));
+        html += nameField;
       }
 
       if (!isRetModal){
