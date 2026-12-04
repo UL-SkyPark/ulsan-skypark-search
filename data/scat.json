@@ -32373,5 +32373,665 @@
     "deadId": "1670072",
     "scaDate": "2026-10-10",
     "deadName": "김택영"
+  },
+  {
+    "deadId": "1670150",
+    "scaDate": "2026-10-11",
+    "deadName": "황민선"
+  },
+  {
+    "deadId": "1670162",
+    "scaDate": "2026-10-11",
+    "deadName": "박용임"
+  },
+  {
+    "deadId": "1670196",
+    "scaDate": "2026-10-13",
+    "deadName": "김동욱"
+  },
+  {
+    "deadId": "1670223",
+    "scaDate": "2026-10-13",
+    "deadName": "송종호"
+  },
+  {
+    "deadId": "1670236",
+    "scaDate": "2026-10-13",
+    "deadName": "김화순"
+  },
+  {
+    "deadId": "1670253",
+    "scaDate": "2026-10-13",
+    "deadName": "이종남"
+  },
+  {
+    "deadId": "1670254",
+    "scaDate": "2026-10-13",
+    "deadName": "손형락"
+  },
+  {
+    "deadId": "1670352",
+    "scaDate": "2026-10-16",
+    "deadName": "우수지사산"
+  },
+  {
+    "deadId": "1670353",
+    "scaDate": "2026-10-16",
+    "deadName": "안정희사산"
+  },
+  {
+    "deadId": "1670354",
+    "scaDate": "2026-10-16",
+    "deadName": "강안희사산"
+  },
+  {
+    "deadId": "1670367",
+    "scaDate": "2026-10-17",
+    "deadName": "박해석"
+  },
+  {
+    "deadId": "1670401",
+    "scaDate": "2026-10-17",
+    "deadName": "박정임"
+  },
+  {
+    "deadId": "1670413",
+    "scaDate": "2026-10-17",
+    "deadName": "이장걸"
+  },
+  {
+    "deadId": "1670441",
+    "scaDate": "2026-10-17",
+    "deadName": "정상용"
+  },
+  {
+    "deadId": "1670432",
+    "scaDate": "2026-10-18",
+    "deadName": "정해준"
+  },
+  {
+    "deadId": "1670436",
+    "scaDate": "2026-10-18",
+    "deadName": "박수임"
+  },
+  {
+    "deadId": "1670437",
+    "scaDate": "2026-10-18",
+    "deadName": "김우수"
+  },
+  {
+    "deadId": "1670447",
+    "scaDate": "2026-10-18",
+    "deadName": "박병일"
+  },
+  {
+    "deadId": "1669440",
+    "scaDate": "2026-10-20",
+    "deadName": "권순남"
+  },
+  {
+    "deadId": "1669441",
+    "scaDate": "2026-10-20",
+    "deadName": "김덕일"
+  },
+  {
+    "deadId": "1669442",
+    "scaDate": "2026-10-20",
+    "deadName": "김상엽"
+  },
+  {
+    "deadId": "1670090",
+    "scaDate": "2026-10-20",
+    "deadName": "김하순"
+  },
+  {
+    "deadId": "1670091",
+    "scaDate": "2026-10-20",
+    "deadName": "노인수"
+  },
+  {
+    "deadId": "1670099",
+    "scaDate": "2026-10-20",
+    "deadName": "정봉진"
+  },
+  {
+    "deadId": "1670100",
+    "scaDate": "2026-10-20",
+    "deadName": "김상순"
+  },
+  {
+    "deadId": "1670477",
+    "scaDate": "2026-10-20",
+    "deadName": "황진"
+  },
+  {
+    "deadId": "1670489",
+    "scaDate": "2026-10-20",
+    "deadName": "윤예중"
+  },
+  {
+    "deadId": "1670504",
+    "scaDate": "2026-10-20",
+    "deadName": "정경숙"
+  },
+  {
+    "deadId": "1670521",
+    "scaDate": "2026-10-20",
+    "deadName": "HUANG LONGZE"
+  },
+  {
+    "deadId": "1670560",
+    "scaDate": "2026-10-20",
+    "deadName": "이강수"
+  },
+  {
+    "deadId": "1670567",
+    "scaDate": "2026-10-20",
+    "deadName": "이영주"
+  },
+  {
+    "deadId": "1670473",
+    "scaDate": "2026-10-21",
+    "deadName": "공현국"
+  },
+  {
+    "deadId": "1670500",
+    "scaDate": "2026-10-21",
+    "deadName": "전주영"
+  },
+  {
+    "deadId": "1670526",
+    "scaDate": "2026-10-21",
+    "deadName": "김채온"
+  },
+  {
+    "deadId": "1670534",
+    "scaDate": "2026-10-21",
+    "deadName": "조현철"
+  },
+  {
+    "deadId": "1670535",
+    "scaDate": "2026-10-21",
+    "deadName": "장병수"
+  },
+  {
+    "deadId": "1670584",
+    "scaDate": "2026-10-21",
+    "deadName": "김화대"
+  },
+  {
+    "deadId": "1670585",
+    "scaDate": "2026-10-21",
+    "deadName": "김명진"
+  },
+  {
+    "deadId": "1670546",
+    "scaDate": "2026-10-22",
+    "deadName": "양두한"
+  },
+  {
+    "deadId": "1670569",
+    "scaDate": "2026-10-22",
+    "deadName": "허봉효"
+  },
+  {
+    "deadId": "1670590",
+    "scaDate": "2026-10-22",
+    "deadName": "윤동년"
+  },
+  {
+    "deadId": "1670624",
+    "scaDate": "2026-10-22",
+    "deadName": "박판진"
+  },
+  {
+    "deadId": "1670381",
+    "scaDate": "2026-10-23",
+    "deadName": "대구서씨2026-16"
+  },
+  {
+    "deadId": "1670382",
+    "scaDate": "2026-10-23",
+    "deadName": "대구서씨2026-17"
+  },
+  {
+    "deadId": "1670602",
+    "scaDate": "2026-10-23",
+    "deadName": "정나경"
+  },
+  {
+    "deadId": "1670643",
+    "scaDate": "2026-10-23",
+    "deadName": "박유림사산"
+  },
+  {
+    "deadId": "1670660",
+    "scaDate": "2026-10-23",
+    "deadName": "김옥선"
+  },
+  {
+    "deadId": "1670258",
+    "scaDate": "2026-10-24",
+    "deadName": "최춘택"
+  },
+  {
+    "deadId": "1670259",
+    "scaDate": "2026-10-24",
+    "deadName": "김선이"
+  },
+  {
+    "deadId": "1670685",
+    "scaDate": "2026-10-24",
+    "deadName": "도성예"
+  },
+  {
+    "deadId": "1670676",
+    "scaDate": "2026-10-25",
+    "deadName": "이만수"
+  },
+  {
+    "deadId": "1670682",
+    "scaDate": "2026-10-25",
+    "deadName": "한상섭"
+  },
+  {
+    "deadId": "1670668",
+    "scaDate": "2026-10-26",
+    "deadName": "박정옥"
+  },
+  {
+    "deadId": "1670725",
+    "scaDate": "2026-10-26",
+    "deadName": "권분선"
+  },
+  {
+    "deadId": "1670727",
+    "scaDate": "2026-10-26",
+    "deadName": "성락조"
+  },
+  {
+    "deadId": "1670769",
+    "scaDate": "2026-10-28",
+    "deadName": "최재홍"
+  },
+  {
+    "deadId": "1670809",
+    "scaDate": "2026-10-28",
+    "deadName": "심하자"
+  },
+  {
+    "deadId": "1669719",
+    "scaDate": "2026-10-30",
+    "deadName": "권을순"
+  },
+  {
+    "deadId": "1669728",
+    "scaDate": "2026-10-30",
+    "deadName": "이구십"
+  },
+  {
+    "deadId": "1670847",
+    "scaDate": "2026-10-30",
+    "deadName": "임승완"
+  },
+  {
+    "deadId": "1670805",
+    "scaDate": "2026-10-31",
+    "deadName": "이찬영"
+  },
+  {
+    "deadId": "1670870",
+    "scaDate": "2026-10-31",
+    "deadName": "LI ZHONGHUA"
+  },
+  {
+    "deadId": "1670889",
+    "scaDate": "2026-10-31",
+    "deadName": "전혜숙"
+  },
+  {
+    "deadId": "1670886",
+    "scaDate": "2026-11-01",
+    "deadName": "공영자"
+  },
+  {
+    "deadId": "1670934",
+    "scaDate": "2026-11-01",
+    "deadName": "임채동"
+  },
+  {
+    "deadId": "1670943",
+    "scaDate": "2026-11-01",
+    "deadName": "이채환"
+  },
+  {
+    "deadId": "1670933",
+    "scaDate": "2026-11-02",
+    "deadName": "오정순"
+  },
+  {
+    "deadId": "1670981",
+    "scaDate": "2026-11-02",
+    "deadName": "조유진사산"
+  },
+  {
+    "deadId": "1670982",
+    "scaDate": "2026-11-02",
+    "deadName": "김민정사산제일아"
+  },
+  {
+    "deadId": "1670983",
+    "scaDate": "2026-11-02",
+    "deadName": "김민정사산제2아"
+  },
+  {
+    "deadId": "1670966",
+    "scaDate": "2026-11-03",
+    "deadName": "이기성"
+  },
+  {
+    "deadId": "1671050",
+    "scaDate": "2026-11-05",
+    "deadName": "유지현"
+  },
+  {
+    "deadId": "1671087",
+    "scaDate": "2026-11-05",
+    "deadName": "조현우"
+  },
+  {
+    "deadId": "1671173",
+    "scaDate": "2026-11-06",
+    "deadName": "차주호"
+  },
+  {
+    "deadId": "1671137",
+    "scaDate": "2026-11-07",
+    "deadName": "김춘순"
+  },
+  {
+    "deadId": "1671174",
+    "scaDate": "2026-11-07",
+    "deadName": "정재술"
+  },
+  {
+    "deadId": "1671178",
+    "scaDate": "2026-11-07",
+    "deadName": "김영자"
+  },
+  {
+    "deadId": "1670012",
+    "scaDate": "2026-11-08",
+    "deadName": "박기열"
+  },
+  {
+    "deadId": "1670015",
+    "scaDate": "2026-11-08",
+    "deadName": "박연택"
+  },
+  {
+    "deadId": "1670016",
+    "scaDate": "2026-11-08",
+    "deadName": "이난이"
+  },
+  {
+    "deadId": "1671180",
+    "scaDate": "2026-11-08",
+    "deadName": "서중호"
+  },
+  {
+    "deadId": "1671187",
+    "scaDate": "2026-11-08",
+    "deadName": "LIU XIANKUN"
+  },
+  {
+    "deadId": "1671189",
+    "scaDate": "2026-11-08",
+    "deadName": "전귀례"
+  },
+  {
+    "deadId": "1671223",
+    "scaDate": "2026-11-08",
+    "deadName": "KIM EN NAM"
+  },
+  {
+    "deadId": "1671287",
+    "scaDate": "2026-11-10",
+    "deadName": "염승우"
+  },
+  {
+    "deadId": "1671306",
+    "scaDate": "2026-11-11",
+    "deadName": "이일재"
+  },
+  {
+    "deadId": "1671307",
+    "scaDate": "2026-11-11",
+    "deadName": "황태호"
+  },
+  {
+    "deadId": "1671319",
+    "scaDate": "2026-11-11",
+    "deadName": "임정애"
+  },
+  {
+    "deadId": "1671324",
+    "scaDate": "2026-11-11",
+    "deadName": "신중길"
+  },
+  {
+    "deadId": "1671330",
+    "scaDate": "2026-11-11",
+    "deadName": "백지은아기"
+  },
+  {
+    "deadId": "1671335",
+    "scaDate": "2026-11-12",
+    "deadName": "도진갑"
+  },
+  {
+    "deadId": "1671396",
+    "scaDate": "2026-11-13",
+    "deadName": "허민희"
+  },
+  {
+    "deadId": "1669806",
+    "scaDate": "2026-11-14",
+    "deadName": "정덕화"
+  },
+  {
+    "deadId": "1671101",
+    "scaDate": "2026-11-14",
+    "deadName": "권일선"
+  },
+  {
+    "deadId": "1671102",
+    "scaDate": "2026-11-14",
+    "deadName": "김종화"
+  },
+  {
+    "deadId": "1671416",
+    "scaDate": "2026-11-14",
+    "deadName": "조성규"
+  },
+  {
+    "deadId": "1671431",
+    "scaDate": "2026-11-14",
+    "deadName": "황영훈"
+  },
+  {
+    "deadId": "1671442",
+    "scaDate": "2026-11-15",
+    "deadName": "이은해태아이"
+  },
+  {
+    "deadId": "1671449",
+    "scaDate": "2026-11-15",
+    "deadName": "윤학근"
+  },
+  {
+    "deadId": "1671489",
+    "scaDate": "2026-11-15",
+    "deadName": "김말분"
+  },
+  {
+    "deadId": "1670242",
+    "scaDate": "2026-11-17",
+    "deadName": "고만식"
+  },
+  {
+    "deadId": "1670243",
+    "scaDate": "2026-11-17",
+    "deadName": "김이순"
+  },
+  {
+    "deadId": "1670785",
+    "scaDate": "2026-11-17",
+    "deadName": "김종개"
+  },
+  {
+    "deadId": "1671522",
+    "scaDate": "2026-11-17",
+    "deadName": "송명복"
+  },
+  {
+    "deadId": "1671527",
+    "scaDate": "2026-11-17",
+    "deadName": "HAN DONGCHANG"
+  },
+  {
+    "deadId": "1671555",
+    "scaDate": "2026-11-18",
+    "deadName": "김길정"
+  },
+  {
+    "deadId": "1671596",
+    "scaDate": "2026-11-18",
+    "deadName": "조정숙"
+  },
+  {
+    "deadId": "1671585",
+    "scaDate": "2026-11-19",
+    "deadName": "WEN XINYU"
+  },
+  {
+    "deadId": "1671586",
+    "scaDate": "2026-11-19",
+    "deadName": "정재희사산"
+  },
+  {
+    "deadId": "1671631",
+    "scaDate": "2026-11-19",
+    "deadName": "박차선"
+  },
+  {
+    "deadId": "1671639",
+    "scaDate": "2026-11-20",
+    "deadName": "장철환"
+  },
+  {
+    "deadId": "1671661",
+    "scaDate": "2026-11-21",
+    "deadName": "이은희"
+  },
+  {
+    "deadId": "1671709",
+    "scaDate": "2026-11-21",
+    "deadName": "심재일"
+  },
+  {
+    "deadId": "1671777",
+    "scaDate": "2026-11-23",
+    "deadName": "김재윤"
+  },
+  {
+    "deadId": "1671807",
+    "scaDate": "2026-11-26",
+    "deadName": "장유순"
+  },
+  {
+    "deadId": "1671836",
+    "scaDate": "2026-11-26",
+    "deadName": "손영진사산"
+  },
+  {
+    "deadId": "1671838",
+    "scaDate": "2026-11-26",
+    "deadName": "윤희연사산"
+  },
+  {
+    "deadId": "1671364",
+    "scaDate": "2026-11-27",
+    "deadName": "이일문"
+  },
+  {
+    "deadId": "1671365",
+    "scaDate": "2026-11-27",
+    "deadName": "이모학"
+  },
+  {
+    "deadId": "1671819",
+    "scaDate": "2026-11-27",
+    "deadName": "박호열"
+  },
+  {
+    "deadId": "1671820",
+    "scaDate": "2026-11-27",
+    "deadName": "윤차귀"
+  },
+  {
+    "deadId": "1671883",
+    "scaDate": "2026-11-27",
+    "deadName": "장익환"
+  },
+  {
+    "deadId": "1671895",
+    "scaDate": "2026-11-28",
+    "deadName": "박주홍"
+  },
+  {
+    "deadId": "1671915",
+    "scaDate": "2026-11-28",
+    "deadName": "손성호"
+  },
+  {
+    "deadId": "1671934",
+    "scaDate": "2026-11-28",
+    "deadName": "김흥주"
+  },
+  {
+    "deadId": "1671929",
+    "scaDate": "2026-11-29",
+    "deadName": "김수관"
+  },
+  {
+    "deadId": "1671963",
+    "scaDate": "2026-11-29",
+    "deadName": "신윤문"
+  },
+  {
+    "deadId": "1671988",
+    "scaDate": "2026-11-30",
+    "deadName": "박준규"
+  },
+  {
+    "deadId": "1672000",
+    "scaDate": "2026-11-30",
+    "deadName": "고영춘"
+  },
+  {
+    "deadId": "1672024",
+    "scaDate": "2026-12-01",
+    "deadName": "허영윤"
+  },
+  {
+    "deadId": "1672054",
+    "scaDate": "2026-12-02",
+    "deadName": "박두순"
+  },
+  {
+    "deadId": "1672081",
+    "scaDate": "2026-12-03",
+    "deadName": "이재식"
   }
 ]
