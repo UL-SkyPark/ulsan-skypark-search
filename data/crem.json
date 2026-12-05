@@ -921,6 +921,54 @@
   },
   {
     "cremDate": "2026-12-05",
+    "cremSeq": 25,
+    "objt": "A001",
+    "burnDate": 1796396400000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1672184,
+    "thedead": {
+      "deadId": 1672184,
+      "deadName": "김점악",
+      "id": 1672184,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600010",
+    "hwaBrazier": {
+      "burnDate": 1796396400000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796396400000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600010",
+      "name": "시설내자연장",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600010"
+      }
+    },
+    "id": {
+      "cremDate": 1796396400000,
+      "cremSeq": 25
+    }
+  },
+  {
+    "cremDate": "2026-12-05",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1796396400000,
