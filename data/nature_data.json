@@ -68305,6 +68305,12 @@
   },
   {
     "natDate": "2026-12-06",
+    "natNo": null,
+    "deadId": "1672200",
+    "deadName": "장옥녀"
+  },
+  {
+    "natDate": "2026-12-06",
     "natNo": "수목장-2-4-0005",
     "deadId": "1672166",
     "deadName": "박종환"
