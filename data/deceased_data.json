@@ -195020,13 +195020,6 @@
     "retDate": null
   },
   {
-    "deadId": "1672284",
-    "strDate": "2026-12-08",
-    "ensNo": null,
-    "deadName": "김인덕",
-    "retDate": null
-  },
-  {
     "deadId": "1672330",
     "strDate": "2026-12-08",
     "ensNo": "1추모의집-10실-개인단-02182",
@@ -195045,6 +195038,13 @@
     "strDate": "2026-12-08",
     "ensNo": "1추모의집-64실-개인단-23112",
     "deadName": "안영자",
+    "retDate": null
+  },
+  {
+    "deadId": "1672284",
+    "strDate": "2026-12-08",
+    "ensNo": "1추모의집-64실-개인단-23113",
+    "deadName": "김인덕",
     "retDate": null
   }
 ]
