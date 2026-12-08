@@ -732,7 +732,7 @@
     "cremSeq": 21,
     "objt": "B001",
     "burnDate": 1796655600000,
-    "burnNo": null,
+    "burnNo": "05",
     "burnChasu": "07",
     "deadId": 1672288,
     "thedead": {
@@ -746,16 +746,24 @@
     "hwaBrazier": {
       "burnDate": 1796655600000,
       "burnChasu": "07",
-      "burnNo": null,
-      "burnStatus": null,
+      "burnNo": "05",
+      "burnStatus": "1",
       "burnStrTime": null,
       "burnEndTime": null,
-      "waitRoom": null,
-      "burnStatusCode": null,
+      "waitRoom": "205",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
       "id": {
         "burnDate": 1796655600000,
         "burnChasu": "07",
-        "burnNo": null
+        "burnNo": "05"
       }
     },
     "objtCode": "B001",
@@ -780,7 +788,7 @@
     "cremSeq": 22,
     "objt": "A001",
     "burnDate": 1796655600000,
-    "burnNo": null,
+    "burnNo": "04",
     "burnChasu": "06",
     "deadId": 1672298,
     "thedead": {
@@ -794,16 +802,24 @@
     "hwaBrazier": {
       "burnDate": 1796655600000,
       "burnChasu": "06",
-      "burnNo": null,
-      "burnStatus": null,
+      "burnNo": "04",
+      "burnStatus": "1",
       "burnStrTime": null,
       "burnEndTime": null,
-      "waitRoom": null,
-      "burnStatusCode": null,
+      "waitRoom": "204",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
       "id": {
         "burnDate": 1796655600000,
         "burnChasu": "06",
-        "burnNo": null
+        "burnNo": "04"
       }
     },
     "objtCode": "A001",
@@ -877,6 +893,54 @@
     "id": {
       "cremDate": 1796655600000,
       "cremSeq": 23
+    }
+  },
+  {
+    "cremDate": "2026-12-08",
+    "cremSeq": 24,
+    "objt": "A001",
+    "burnDate": 1796655600000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1672284,
+    "thedead": {
+      "deadId": 1672284,
+      "deadName": "김인덕",
+      "id": 1672284,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1796655600000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796655600000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1796655600000,
+      "cremSeq": 24
     }
   },
   {
