@@ -195020,17 +195020,17 @@
     "retDate": null
   },
   {
-    "deadId": "1672248",
-    "strDate": "2026-12-08",
-    "ensNo": null,
-    "deadName": "안영자",
-    "retDate": null
-  },
-  {
     "deadId": "1672266",
     "strDate": "2026-12-08",
     "ensNo": "1추모의집-64실-개인단-23111",
     "deadName": "정해민",
+    "retDate": null
+  },
+  {
+    "deadId": "1672248",
+    "strDate": "2026-12-08",
+    "ensNo": "1추모의집-64실-개인단-23112",
+    "deadName": "안영자",
     "retDate": null
   }
 ]
