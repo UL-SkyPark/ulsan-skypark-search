@@ -446,5 +446,53 @@
       "cremDate": 1796742000000,
       "cremSeq": 8
     }
+  },
+  {
+    "cremDate": "2026-12-09",
+    "cremSeq": 9,
+    "objt": "A001",
+    "burnDate": 1796742000000,
+    "burnNo": null,
+    "burnChasu": "03",
+    "deadId": 1672290,
+    "thedead": {
+      "deadId": 1672290,
+      "deadName": "김봉선",
+      "id": 1672290,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1796742000000,
+      "burnChasu": "03",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796742000000,
+        "burnChasu": "03",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "3회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1796742000000,
+      "cremSeq": 9
+    }
   }
 ]
