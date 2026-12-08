@@ -953,6 +953,54 @@
   },
   {
     "cremDate": "2026-12-08",
+    "cremSeq": 25,
+    "objt": "B001",
+    "burnDate": 1796655600000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672286,
+    "thedead": {
+      "deadId": 1672286,
+      "deadName": "옥광보",
+      "id": 1672286,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1796655600000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796655600000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1796655600000,
+      "cremSeq": 25
+    }
+  },
+  {
+    "cremDate": "2026-12-08",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1796655600000,
