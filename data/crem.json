@@ -1065,6 +1065,174 @@
   },
   {
     "cremDate": "2026-12-10",
+    "cremSeq": 27,
+    "objt": "B001",
+    "burnDate": 1796828400000,
+    "burnNo": "03",
+    "burnChasu": "08",
+    "deadId": 1672181,
+    "thedead": {
+      "deadId": 1672181,
+      "deadName": "정경오",
+      "id": 1672181,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1796828400000,
+      "burnChasu": "08",
+      "burnNo": "03",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "203",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1796828400000,
+        "burnChasu": "08",
+        "burnNo": "03"
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "8회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1796828400000,
+      "cremSeq": 27
+    }
+  },
+  {
+    "cremDate": "2026-12-10",
+    "cremSeq": 28,
+    "objt": "B001",
+    "burnDate": 1796828400000,
+    "burnNo": "02",
+    "burnChasu": "07",
+    "deadId": 1672176,
+    "thedead": {
+      "deadId": 1672176,
+      "deadName": "정경준",
+      "id": 1672176,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1796828400000,
+      "burnChasu": "07",
+      "burnNo": "02",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "202",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1796828400000,
+        "burnChasu": "07",
+        "burnNo": "02"
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1796828400000,
+      "cremSeq": 28
+    }
+  },
+  {
+    "cremDate": "2026-12-10",
+    "cremSeq": 29,
+    "objt": "B001",
+    "burnDate": 1796828400000,
+    "burnNo": "06",
+    "burnChasu": "07",
+    "deadId": 1672177,
+    "thedead": {
+      "deadId": 1672177,
+      "deadName": "김분옥",
+      "id": 1672177,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1796828400000,
+      "burnChasu": "07",
+      "burnNo": "06",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "206",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1796828400000,
+        "burnChasu": "07",
+        "burnNo": "06"
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1796828400000,
+      "cremSeq": 29
+    }
+  },
+  {
+    "cremDate": "2026-12-10",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1796828400000,
