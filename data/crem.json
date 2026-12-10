@@ -889,6 +889,54 @@
   },
   {
     "cremDate": "2026-12-10",
+    "cremSeq": 24,
+    "objt": "A001",
+    "burnDate": 1796828400000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1672352,
+    "thedead": {
+      "deadId": 1672352,
+      "deadName": "배상규",
+      "id": 1672352,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600006",
+    "hwaBrazier": {
+      "burnDate": 1796828400000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1796828400000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600006",
+      "name": "유택동산",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600006"
+      }
+    },
+    "id": {
+      "cremDate": 1796828400000,
+      "cremSeq": 24
+    }
+  },
+  {
+    "cremDate": "2026-12-10",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1796828400000,
