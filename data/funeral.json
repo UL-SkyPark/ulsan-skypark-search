@@ -7085,6 +7085,11 @@
     "dcGubun": "TCM1200001"
   },
   {
+    "deadId": "1672344",
+    "deadName": "조영환",
+    "dcGubun": "TCM1200099"
+  },
+  {
     "deadId": "1672376",
     "deadName": "장승환",
     "dcGubun": "TCM1200002"
@@ -7098,5 +7103,10 @@
     "deadId": "1672380",
     "deadName": "김정옥",
     "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1672394",
+    "deadName": "이순자",
+    "dcGubun": "TCM1200099"
   }
 ]
