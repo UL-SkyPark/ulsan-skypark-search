@@ -195153,9 +195153,16 @@
     "retDate": null
   },
   {
+    "deadId": "1465647",
+    "strDate": "2026-12-11",
+    "ensNo": "1추모의집-09실-부부단-02055",
+    "deadName": "김상헌",
+    "retDate": null
+  },
+  {
     "deadId": "1672370",
     "strDate": "2026-12-11",
-    "ensNo": null,
+    "ensNo": "1추모의집-09실-부부단-02055",
     "deadName": "김해경",
     "retDate": null
   },
