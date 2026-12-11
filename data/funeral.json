@@ -7130,8 +7130,18 @@
     "dcGubun": "TCM1200002"
   },
   {
+    "deadId": "1672417",
+    "deadName": "한재필",
+    "dcGubun": "TCM1200003"
+  },
+  {
     "deadId": "1672428",
     "deadName": "박규일",
     "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1672445",
+    "deadName": "박영화",
+    "dcGubun": "TCM1200001"
   }
 ]
