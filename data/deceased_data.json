@@ -154865,7 +154865,7 @@
     "strDate": "2024-08-09",
     "ensNo": "1추모의집-57실-개인단-19369",
     "deadName": "김경배",
-    "retDate": null
+    "retDate": "2026-12-12"
   },
   {
     "deadId": "1475049",
@@ -195206,6 +195206,13 @@
     "strDate": "2026-12-11",
     "ensNo": "1추모의집-64실-개인단-23125",
     "deadName": "백승우",
+    "retDate": null
+  },
+  {
+    "deadId": "1672413",
+    "strDate": "2026-12-12",
+    "ensNo": null,
+    "deadName": "박태숙",
     "retDate": null
   },
   {
