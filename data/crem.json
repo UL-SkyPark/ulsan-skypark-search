@@ -449,6 +449,54 @@
   },
   {
     "cremDate": "2026-12-12",
+    "cremSeq": 17,
+    "objt": "A001",
+    "burnDate": 1797001200000,
+    "burnNo": null,
+    "burnChasu": "05",
+    "deadId": 1672429,
+    "thedead": {
+      "deadId": 1672429,
+      "deadName": "장종보",
+      "id": 1672429,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797001200000,
+      "burnChasu": "05",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797001200000,
+        "burnChasu": "05",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "5회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797001200000,
+      "cremSeq": 17
+    }
+  },
+  {
+    "cremDate": "2026-12-12",
     "cremSeq": 2,
     "objt": "A001",
     "burnDate": 1797001200000,
