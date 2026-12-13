@@ -7155,8 +7155,18 @@
     "dcGubun": "TCM1200001"
   },
   {
+    "deadId": "1672449",
+    "deadName": "천영철",
+    "dcGubun": "TCM1200001"
+  },
+  {
     "deadId": "1672471",
     "deadName": "이필윤",
     "dcGubun": "TCM1200001"
+  },
+  {
+    "deadId": "1672484",
+    "deadName": "JINFENGLIAN",
+    "dcGubun": "TCM1200099"
   }
 ]
