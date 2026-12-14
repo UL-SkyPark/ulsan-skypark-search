@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>잔디장 구역 안내 | 울산하늘공원</title>
+  <style>
+    :root {
+      color: #20322b;
+      background: #f4f6f0;
+      font: 100%/1.55 system-ui, "맑은 고딕", sans-serif;
+    }
+    body { margin: 0; }
+    main { max-width: 58rem; margin: auto; padding: clamp(1rem, 4vw, 2rem); }
+    header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .8rem; margin-bottom: 1rem; }
+    p { margin: 0; }
+    .place { font-size: .95rem; font-weight: 600; color: #395546; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: .1rem 0 0; line-height: 1.2; }
+    button { font: inherit; padding: .45rem .9rem; color: inherit; border: 1px solid #62796b; border-radius: .4rem; background: #fff; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #176c57; outline-offset: 3px; }
+    figure { margin: 0; }
+    svg { display: block; width: 100%; height: auto; aspect-ratio: 960 / 588; background: #e8ede5; border-radius: .65rem; }
+    .outline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .outline rect { rx: 9; }
+    figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; padding-top: .85rem; font-size: .92rem; }
+    a { color: #305c4b; text-underline-offset: .18em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="place">울산하늘공원 잔디장</p>
+        <h1 id="zone-title">구역 안내</h1>
+      </div>
+      <button type="button" id="map-scale" aria-controls="lawn-map" hidden>전체 지도 보기</button>
+    </header>
+    <figure>
+      <svg id="lawn-map" viewBox="0 0 960 588" role="img" aria-labelledby="map-title">
+        <title id="map-title">울산하늘공원 잔디장 구역 지도</title>
+        <image href="https://www.uic.or.kr/images/skypark/enshrine/jandi_s_img.JPG" width="960" height="588" />
+        <g id="zone-marker" class="outline" visibility="hidden" aria-hidden="true">
+          <g stroke="#fff" stroke-width="8">
+            <rect x="-45" y="-14" width="90" height="28" />
+            <path d="M0-50v27m-9-9 9 9 9-9" />
+          </g>
+          <g stroke="#ad151c" stroke-width="4">
+            <rect x="-45" y="-14" width="90" height="28" />
+            <path d="M0-50v27m-9-9 9 9 9-9" />
+          </g>
+        </g>
+      </svg>
+      <figcaption>
+        <p id="map-guide">안내문에 적힌 구역을 지도에서 확인해 주세요.</p>
+        <a href="https://www.uic.or.kr/skypark/enshrine/enshrine03.do">지도 출처 · 울산하늘공원</a>
+      </figcaption>
+    </figure>
+  </main>
+  <script>
+    'use strict';
+
+    const width = 960;
+    const height = 588;
+    // Centers of the printed zone labels on the official map, in its 960 × 588 view box.
+    const zoneCenters = [
+      [[296, 67], [370, 86], [474, 93], [256, 132], [435, 141], [515, 182], [576, 200],
+        [624, 269], [809, 522], [756, 472], [715, 419], [649, 363], [544, 298],
+        [424, 215], [348, 186], [278, 212], [170, 245]],
+      [[647, 493], [504, 360], [370, 297], [261, 322], [149, 388], [77, 471], [139, 449],
+        [237, 373], [224, 439], [324, 354], [380, 380], [481, 411], [567, 476],
+        [489, 454], [417, 473], [346, 434], [268, 469]],
+    ];
+
+    const heading = document.getElementById('zone-title');
+    const map = document.getElementById('lawn-map');
+    const mapTitle = document.getElementById('map-title');
+    const marker = document.getElementById('zone-marker');
+    const guide = document.getElementById('map-guide');
+    const scale = document.getElementById('map-scale');
+    let center;
+    let overview;
+
+    function setView() {
+      if (!center || overview) {
+        map.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+      } else {
+        const windowWidth = 430;
+        const windowHeight = 263.375;
+        const left = Math.max(0, Math.min(width - windowWidth, center[0] - windowWidth / 2));
+        const top = Math.max(0, Math.min(height - windowHeight, center[1] - windowHeight / 2));
+        map.setAttribute('viewBox', [left, top, windowWidth, windowHeight].join(' '));
+      }
+      scale.textContent = overview ? '선택 구역 확대' : '전체 지도 보기';
+    }
+
+    function showZone() {
+      const zone = /^([12])-([1-9]|1[0-7])$/.exec(location.hash.slice(1));
+      center = zone && zoneCenters[Number(zone[1]) - 1][Number(zone[2]) - 1];
+      scale.hidden = !center;
+      marker.setAttribute('visibility', center ? 'visible' : 'hidden');
+      if (center) {
+        const label = zone[0] + '구역';
+        heading.textContent = label;
+        mapTitle.textContent = label + '이 표시된 울산하늘공원 잔디장 지도';
+        guide.textContent = '붉은 화살표가 가리키는 구역으로 이동한 뒤, 출력물의 안장번호를 확인해 주세요.';
+        marker.setAttribute('transform', 'translate(' + center.join(' ') + ')');
+      } else {
+        heading.textContent = '구역 안내';
+        mapTitle.textContent = '울산하늘공원 잔디장 구역 지도';
+        guide.textContent = '안내문에 적힌 구역을 지도에서 확인해 주세요.';
+      }
+      overview = !matchMedia('(max-width: 600px)').matches;
+      setView();
+    }
+
+    scale.addEventListener('click', () => {
+      overview = !overview;
+      setView();
+    });
+    window.addEventListener('hashchange', showZone);
+    showZone();
+  </script>
+</body>
+</html>
