@@ -60,7 +60,7 @@
       [829, 360.5], [598, 373], [646, 377.5], [692.5, 384], [739, 388.5],
       [786.5, 393], [604.5, 407.5], [652, 414.5], [704.5, 419], [610, 444.5], [663, 448],
     ];
-    const [left, top, width, height] = [550, 264, 405, 249];
+    const [left, mapTop, width, height] = [550, 264, 405, 249];
     const heading = document.getElementById('tree-title');
     const map = document.getElementById('tree-map');
     const mapTitle = document.getElementById('map-title');
@@ -70,12 +70,12 @@
     let overview;
 
     function renderView() {
-      let frame = [left, top, width, height];
+      let frame = [left, mapTop, width, height];
       if (center && !overview) {
         const zoomWidth = width / 2;
         const zoomHeight = height / 2;
         const x = Math.max(left, Math.min(left + width - zoomWidth, center[0] - zoomWidth / 2));
-        const y = Math.max(top, Math.min(top + height - zoomHeight, center[1] - zoomHeight / 2));
+        const y = Math.max(mapTop, Math.min(mapTop + height - zoomHeight, center[1] - zoomHeight / 2));
         frame = [x, y, zoomWidth, zoomHeight];
       }
       map.setAttribute('viewBox', frame.join(' '));
