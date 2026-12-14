@@ -23,7 +23,7 @@
     svg { display: block; width: 100%; height: auto; aspect-ratio: 960 / 588; background: #e8ede5; border-radius: .65rem; }
     .outline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
     .outline rect { rx: 9; }
-    figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; padding-top: .85rem; font-size: .92rem; }
+    figcaption { padding-top: .85rem; font-size: .92rem; }
     a { color: #305c4b; text-underline-offset: .18em; }
   </style>
 </head>
@@ -52,7 +52,6 @@
         </g>
       </svg>
       <figcaption>
-        <p id="map-guide">안내문에 적힌 구역을 지도에서 확인해 주세요.</p>
         <a href="https://www.uic.or.kr/skypark/enshrine/enshrine03.do">지도 출처 · 울산하늘공원</a>
       </figcaption>
     </figure>
@@ -76,7 +75,6 @@
     const map = document.getElementById('lawn-map');
     const mapTitle = document.getElementById('map-title');
     const marker = document.getElementById('zone-marker');
-    const guide = document.getElementById('map-guide');
     const scale = document.getElementById('map-scale');
     let center;
     let overview;
@@ -103,12 +101,10 @@
         const label = zone[0] + '구역';
         heading.textContent = label;
         mapTitle.textContent = label + '이 표시된 울산하늘공원 잔디장 지도';
-        guide.textContent = '붉은 화살표가 가리키는 구역으로 이동한 뒤, 출력물의 안장번호를 확인해 주세요.';
         marker.setAttribute('transform', 'translate(' + center.join(' ') + ')');
       } else {
         heading.textContent = '구역 안내';
         mapTitle.textContent = '울산하늘공원 잔디장 구역 지도';
-        guide.textContent = '안내문에 적힌 구역을 지도에서 확인해 주세요.';
       }
       overview = !matchMedia('(max-width: 600px)').matches;
       setView();
