@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>수목장 1구역 안내 | 울산하늘공원</title>
+  <style>
+    :root { color: #20322b; background: #f4f6f0; font: 100%/1.55 system-ui, "맑은 고딕", sans-serif; }
+    body { margin: 0; }
+    main { max-width: 58rem; margin: auto; padding: clamp(1rem, 4vw, 2rem); }
+    header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .8rem; margin-bottom: 1rem; }
+    p { margin: 0; }
+    .place { font-size: .95rem; font-weight: 600; color: #395546; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: .1rem 0 0; line-height: 1.2; }
+    button { font: inherit; padding: .45rem .9rem; color: inherit; border: 1px solid #62796b; border-radius: .4rem; background: #fff; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #176c57; outline-offset: .18rem; }
+    figure { margin: 0; }
+    svg { display: block; width: 100%; height: auto; aspect-ratio: 405 / 249; background: #e8ede5; border-radius: .65rem; }
+    .marker { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    figcaption { padding-top: .85rem; font-size: .92rem; }
+    a { color: #305c4b; text-underline-offset: .18em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="place">울산하늘공원 수목장</p>
+        <h1 id="tree-title">1구역</h1>
+      </div>
+      <button type="button" id="map-scale" aria-controls="tree-map" hidden>확대 보기</button>
+    </header>
+    <figure>
+      <svg id="tree-map" viewBox="550 264 405 249" role="img" aria-labelledby="map-title">
+        <title id="map-title">울산하늘공원 수목장 1구역 지도</title>
+        <image href="https://www.uic.or.kr/images/skypark/enshrine/tree_img.JPG" width="1050" height="787.5" />
+        <g id="tree-marker" class="marker" visibility="hidden" aria-hidden="true">
+          <g stroke="#fff" stroke-width="3.8">
+            <rect x="-16" y="-8" width="32" height="16" rx="4" />
+            <path d="M0-24v13m-4-4 4 4 4-4" />
+          </g>
+          <g stroke="#ad151c" stroke-width="2">
+            <rect x="-16" y="-8" width="32" height="16" rx="4" />
+            <path d="M0-24v13m-4-4 4 4 4-4" />
+          </g>
+        </g>
+      </svg>
+      <figcaption><a href="https://www.uic.or.kr/skypark/enshrine/enshrine03.do">지도 출처 · 울산하늘공원</a></figcaption>
+    </figure>
+  </main>
+  <script>
+    'use strict';
+
+    // Centers of the numbered trees on the public photo, in order from 1 to 26.
+    const treeCenters = [
+      [875.5, 293.5], [911.5, 293], [587.5, 304.5], [631.5, 306], [678, 309.5],
+      [721, 312.5], [768.5, 316.5], [816, 320], [859.5, 324], [914.5, 328],
+      [596, 339], [637.5, 342], [683.5, 346.5], [729.5, 352.5], [776.5, 356],
+      [829, 360.5], [598, 373], [646, 377.5], [692.5, 384], [739, 388.5],
+      [786.5, 393], [604.5, 407.5], [652, 414.5], [704.5, 419], [610, 444.5], [663, 448],
+    ];
+    const [left, top, width, height] = [550, 264, 405, 249];
+    const heading = document.getElementById('tree-title');
+    const map = document.getElementById('tree-map');
+    const mapTitle = document.getElementById('map-title');
+    const marker = document.getElementById('tree-marker');
+    const scale = document.getElementById('map-scale');
+    let center;
+    let overview;
+
+    function renderView() {
+      let frame = [left, top, width, height];
+      if (center && !overview) {
+        const zoomWidth = width / 2;
+        const zoomHeight = height / 2;
+        const x = Math.max(left, Math.min(left + width - zoomWidth, center[0] - zoomWidth / 2));
+        const y = Math.max(top, Math.min(top + height - zoomHeight, center[1] - zoomHeight / 2));
+        frame = [x, y, zoomWidth, zoomHeight];
+      }
+      map.setAttribute('viewBox', frame.join(' '));
+      scale.textContent = overview ? '확대 보기' : '전체 지도';
+    }
+
+    function showTree() {
+      const tree = /^#1-([1-9]|1\d|2[0-6])$/.exec(location.hash)?.[1];
+      center = tree ? treeCenters[Number(tree) - 1] : null;
+      overview = true;
+      scale.hidden = !center;
+      marker.setAttribute('visibility', center ? 'visible' : 'hidden');
+      heading.textContent = tree ? '1구역 · ' + tree + '번 나무' : '1구역';
+      mapTitle.textContent = tree ? '1구역 ' + tree + '번 나무가 표시된 수목장 지도' : '울산하늘공원 수목장 1구역 지도';
+      if (center) marker.setAttribute('transform', 'translate(' + center.join(' ') + ')');
+      renderView();
+    }
+
+    scale.addEventListener('click', () => {
+      overview = !overview;
+      renderView();
+    });
+    window.addEventListener('hashchange', showTree);
+    showTree();
+  </script>
+</body>
+</html>
