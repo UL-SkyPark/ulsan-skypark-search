@@ -19,7 +19,17 @@
     svg { display: block; width: 100%; height: auto; aspect-ratio: 405 / 249; background: #e8ede5; border-radius: .65rem; }
     main[data-zone="2"] { max-width: 33rem; }
     main[data-zone="2"] svg { aspect-ratio: 278 / 375; }
-    main[data-zone="2"] .zone-one-marker, main:not([data-zone="2"]) .zone-two-marker { display: none; }
+    main[data-zone="2"] .zone-one-marker,
+    main:not([data-zone="2"]) :is(.zone-two-marker, #zone-two-numbers) { display: none; }
+    #zone-two-numbers circle { fill: #12372d; stroke: #fff; stroke-width: 1.5; }
+    #zone-two-numbers text {
+      fill: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
     .marker { fill: none; stroke-linecap: round; stroke-linejoin: round; }
     figcaption { padding-top: .85rem; font-size: .92rem; }
     a { color: #305c4b; text-underline-offset: .18em; }
@@ -38,6 +48,7 @@
       <svg id="tree-map" viewBox="550 264 405 249" role="img" aria-labelledby="map-title">
         <title id="map-title">울산하늘공원 수목장 1구역 지도</title>
         <image id="tree-photo" href="https://www.uic.or.kr/images/skypark/enshrine/tree_img.JPG" width="1050" height="787.5" />
+        <g id="zone-two-numbers" aria-hidden="true"></g>
         <g id="tree-marker" class="marker" visibility="hidden" aria-hidden="true">
           <g class="zone-one-marker">
             <g stroke="#fff" stroke-width="3.8">
@@ -51,12 +62,12 @@
           </g>
           <g class="zone-two-marker">
             <g stroke="#fff" stroke-width="3.8">
-              <circle r="10" />
-              <path d="M0-25v12m-4-4 4 4 4-4" />
+              <circle r="14" />
+              <path d="M0-25v9m-4-4 4 4 4-4" />
             </g>
             <g stroke="#ad151c" stroke-width="2">
-              <circle r="10" />
-              <path d="M0-25v12m-4-4 4 4 4-4" />
+              <circle r="14" />
+              <path d="M0-25v9m-4-4 4 4 4-4" />
             </g>
           </g>
         </g>
@@ -109,6 +120,19 @@
     let overview;
     let activeZone = '1';
 
+    const zoneTwoNumbers = document.getElementById('zone-two-numbers');
+    const svgNamespace = map.namespaceURI;
+    for (const [index, [x, y]] of zoneTwoTrees.entries()) {
+      const badge = document.createElementNS(svgNamespace, 'g');
+      badge.setAttribute('transform', 'translate(' + x + ' ' + y + ')');
+      const circle = document.createElementNS(svgNamespace, 'circle');
+      circle.setAttribute('r', '10.5');
+      const number = document.createElementNS(svgNamespace, 'text');
+      number.textContent = String(index + 1);
+      badge.append(circle, number);
+      zoneTwoNumbers.append(badge);
+    }
+
     function renderView() {
       const [left, mapTop, width, height] = zones[activeZone].frame;
       let frame = [left, mapTop, width, height];
@@ -124,7 +148,8 @@
     }
 
     function showTree() {
-      const [, zone = '1', tree] = /^#([12])-([1-9]|1\d|2[0-6])$/.exec(location.hash) || [];
+      const treeKey = new URLSearchParams(location.search).get('tree') ?? location.hash.slice(1);
+      const [, zone = '1', tree] = /^([12])-([1-9]|1\d|2[0-6])$/.exec(treeKey) || [];
       activeZone = zone;
       guide.dataset.zone = zone;
       const locationMap = zones[zone];
