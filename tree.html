@@ -16,11 +16,13 @@
     button { font: inherit; padding: .45rem .9rem; color: inherit; border: 1px solid #62796b; border-radius: .4rem; background: #fff; cursor: pointer; }
     button:focus-visible, a:focus-visible { outline: 3px solid #176c57; outline-offset: .18rem; }
     figure { margin: 0; }
-    svg { display: block; width: 100%; height: auto; aspect-ratio: 405 / 249; background: #e8ede5; border-radius: .65rem; }
-    main[data-zone="2"] { max-width: 33rem; }
-    main[data-zone="2"] svg { aspect-ratio: 278 / 375; }
+    svg { display: block; width: 100%; height: auto; background: #e8ede5; border-radius: .65rem; }
+    main[data-zone="2"][data-view="detail"] { max-width: 33rem; }
+    /* Align the public aerial photo with the approved zone 2 crop. */
+    main[data-zone="2"] #tree-photo { transform: translate(-4.93px, -35.8px) scale(1.190476); }
+    main[data-zone="2"][data-view="detail"] #tree-photo,
     main[data-zone="2"] .zone-one-marker,
-    main:not([data-zone="2"]) :is(.zone-two-marker, #zone-two-numbers) { display: none; }
+    main:not([data-zone="2"]) :is(.zone-two-marker, #zone-two-photo, #zone-two-numbers) { display: none; }
     #zone-two-numbers circle { fill: #12372d; stroke: #fff; stroke-width: 1.5; }
     #zone-two-numbers text {
       fill: #fff;
@@ -48,6 +50,7 @@
       <svg id="tree-map" viewBox="550 264 405 249" role="img" aria-labelledby="map-title">
         <title id="map-title">울산하늘공원 수목장 1구역 지도</title>
         <image id="tree-photo" href="https://www.uic.or.kr/images/skypark/enshrine/tree_img.JPG" width="1050" height="787.5" />
+        <image id="zone-two-photo" href="./images/tree-zone-2.jpg" x="412" y="301" width="278" height="375" />
         <g id="zone-two-numbers" aria-hidden="true"></g>
         <g id="tree-marker" class="marker" visibility="hidden" aria-hidden="true">
           <g class="zone-one-marker">
@@ -100,17 +103,15 @@
     const zones = {
       1: {
         frame: [550, 264, 405, 249],
-        photo: { href: 'https://www.uic.or.kr/images/skypark/enshrine/tree_img.JPG', x: 0, y: 0, width: 1050, height: 787.5 },
         trees: zoneOneTrees,
       },
       2: {
         frame: [412, 301, 278, 375],
-        photo: { href: './images/tree-zone-2.jpg', x: 412, y: 301, width: 278, height: 375 },
         trees: zoneTwoTrees,
       },
     };
+    const twoZoneOverview = [412, 286, 710, 400];
     const guide = document.getElementById('tree-guide');
-    const photo = document.getElementById('tree-photo');
     const heading = document.getElementById('tree-title');
     const map = document.getElementById('tree-map');
     const mapTitle = document.getElementById('map-title');
@@ -136,7 +137,9 @@
     function renderView() {
       const [left, mapTop, width, height] = zones[activeZone].frame;
       let frame = [left, mapTop, width, height];
-      if (center && !overview) {
+      if (activeZone === '2') {
+        if (overview) frame = twoZoneOverview;
+      } else if (center && !overview) {
         const zoomWidth = width / 2;
         const zoomHeight = height / 2;
         const x = Math.max(left, Math.min(left + width - zoomWidth, center[0] - zoomWidth / 2));
@@ -144,6 +147,9 @@
         frame = [x, y, zoomWidth, zoomHeight];
       }
       map.setAttribute('viewBox', frame.join(' '));
+      guide.dataset.view = overview ? 'overview' : 'detail';
+      const mapLabel = activeZone === '2' && overview ? '1·2구역 지도 · ' + heading.textContent : heading.textContent + ' 지도';
+      mapTitle.textContent = '울산하늘공원 수목장 ' + mapLabel;
       scale.textContent = overview ? '확대 보기' : '전체 지도';
     }
 
@@ -153,16 +159,12 @@
       activeZone = zone;
       guide.dataset.zone = zone;
       const locationMap = zones[zone];
-      for (const [name, value] of Object.entries(locationMap.photo)) {
-        if (photo.getAttribute(name) !== String(value)) photo.setAttribute(name, value);
-      }
       center = tree ? locationMap.trees[Number(tree) - 1] : null;
       overview = true;
       scale.hidden = !center;
       marker.setAttribute('visibility', center ? 'visible' : 'hidden');
       const label = zone + '구역';
       heading.textContent = tree ? label + ' · ' + tree + '번 나무' : label;
-      mapTitle.textContent = tree ? label + ' ' + tree + '번 나무가 표시된 수목장 지도' : '울산하늘공원 수목장 ' + label + ' 지도';
       if (center) marker.setAttribute('transform', 'translate(' + center.join(' ') + ')');
       renderView();
     }
