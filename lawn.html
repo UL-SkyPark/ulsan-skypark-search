@@ -34,7 +34,7 @@
         <p class="place">울산하늘공원 잔디장</p>
         <h1 id="zone-title">구역 안내</h1>
       </div>
-      <button type="button" id="map-scale" aria-controls="lawn-map" hidden>전체 지도 보기</button>
+      <button type="button" id="map-scale" aria-controls="lawn-map" hidden>확대 보기</button>
     </header>
     <figure>
       <svg id="lawn-map" viewBox="0 0 960 588" role="img" aria-labelledby="map-title">
@@ -89,7 +89,7 @@
         const top = Math.max(0, Math.min(height - windowHeight, center[1] - windowHeight / 2));
         map.setAttribute('viewBox', [left, top, windowWidth, windowHeight].join(' '));
       }
-      scale.textContent = overview ? '선택 구역 확대' : '전체 지도 보기';
+      scale.textContent = overview ? '확대 보기' : '전체 지도';
     }
 
     function showZone() {
@@ -106,7 +106,7 @@
         heading.textContent = '구역 안내';
         mapTitle.textContent = '울산하늘공원 잔디장 구역 지도';
       }
-      overview = !matchMedia('(max-width: 600px)').matches;
+      overview = true;
       setView();
     }
 
