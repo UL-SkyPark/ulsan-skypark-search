@@ -729,6 +729,54 @@
   },
   {
     "cremDate": "2026-12-16",
+    "cremSeq": 21,
+    "objt": "B001",
+    "burnDate": 1797346800000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672600,
+    "thedead": {
+      "deadId": 1672600,
+      "deadName": "윤해영",
+      "id": 1672600,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797346800000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797346800000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797346800000,
+      "cremSeq": 21
+    }
+  },
+  {
+    "cremDate": "2026-12-16",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1797346800000,
