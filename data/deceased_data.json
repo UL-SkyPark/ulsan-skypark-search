@@ -11071,7 +11071,7 @@
     "strDate": "2014-03-08",
     "ensNo": "1추모의집-14실-개인단-03725",
     "deadName": "이태섭",
-    "retDate": null
+    "retDate": "2026-12-17"
   },
   {
     "deadId": "1454503",
@@ -195437,6 +195437,13 @@
     "strDate": "2026-12-16",
     "ensNo": "1추모의집-64실-개인단-23148",
     "deadName": "배영수",
+    "retDate": null
+  },
+  {
+    "deadId": "1672581",
+    "strDate": "2026-12-17",
+    "ensNo": null,
+    "deadName": "김옥화",
     "retDate": null
   },
   {
