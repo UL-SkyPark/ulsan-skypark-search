@@ -278,5 +278,101 @@
       "cremDate": 1797433200000,
       "cremSeq": 5
     }
+  },
+  {
+    "cremDate": "2026-12-17",
+    "cremSeq": 6,
+    "objt": "A001",
+    "burnDate": 1797433200000,
+    "burnNo": null,
+    "burnChasu": "02",
+    "deadId": 1672575,
+    "thedead": {
+      "deadId": 1672575,
+      "deadName": "정영문",
+      "id": 1672575,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797433200000,
+      "burnChasu": "02",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797433200000,
+        "burnChasu": "02",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "2회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797433200000,
+      "cremSeq": 6
+    }
+  },
+  {
+    "cremDate": "2026-12-17",
+    "cremSeq": 7,
+    "objt": "A001",
+    "burnDate": 1797433200000,
+    "burnNo": null,
+    "burnChasu": "02",
+    "deadId": 1672583,
+    "thedead": {
+      "deadId": 1672583,
+      "deadName": "박계매",
+      "id": 1672583,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797433200000,
+      "burnChasu": "02",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797433200000,
+        "burnChasu": "02",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "2회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797433200000,
+      "cremSeq": 7
+    }
   }
 ]
