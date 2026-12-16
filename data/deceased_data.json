@@ -195440,9 +195440,16 @@
     "retDate": null
   },
   {
+    "deadId": "1454502",
+    "strDate": "2026-12-17",
+    "ensNo": "1추모의집-09실-부부단-02060",
+    "deadName": "이태섭",
+    "retDate": null
+  },
+  {
     "deadId": "1672581",
     "strDate": "2026-12-17",
-    "ensNo": null,
+    "ensNo": "1추모의집-09실-부부단-02060",
     "deadName": "김옥화",
     "retDate": null
   },
