@@ -505,6 +505,62 @@
   },
   {
     "cremDate": "2026-12-17",
+    "cremSeq": 18,
+    "objt": "A001",
+    "burnDate": 1797433200000,
+    "burnNo": "09",
+    "burnChasu": "05",
+    "deadId": 1672610,
+    "thedead": {
+      "deadId": 1672610,
+      "deadName": "정영한",
+      "id": 1672610,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797433200000,
+      "burnChasu": "05",
+      "burnNo": "09",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "209",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1797433200000,
+        "burnChasu": "05",
+        "burnNo": "09"
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "5회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797433200000,
+      "cremSeq": 18
+    }
+  },
+  {
+    "cremDate": "2026-12-17",
     "cremSeq": 2,
     "objt": "A001",
     "burnDate": 1797433200000,
