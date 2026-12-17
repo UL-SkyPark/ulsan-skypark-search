@@ -859,17 +859,17 @@
       "burnDate": 1797433200000,
       "burnChasu": "06",
       "burnNo": "02",
-      "burnStatus": "1",
+      "burnStatus": "2",
       "burnStrTime": null,
       "burnEndTime": null,
       "waitRoom": "202",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "1",
-        "name": "접수",
+        "code": "2",
+        "name": "운구 중",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "1"
+          "code": "2"
         }
       },
       "id": {
@@ -1245,6 +1245,102 @@
     "id": {
       "cremDate": 1797433200000,
       "cremSeq": 3
+    }
+  },
+  {
+    "cremDate": "2026-12-17",
+    "cremSeq": 30,
+    "objt": "B001",
+    "burnDate": 1797433200000,
+    "burnNo": null,
+    "burnChasu": "08",
+    "deadId": 1672472,
+    "thedead": {
+      "deadId": 1672472,
+      "deadName": "이귀순",
+      "id": 1672472,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797433200000,
+      "burnChasu": "08",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797433200000,
+        "burnChasu": "08",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "8회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797433200000,
+      "cremSeq": 30
+    }
+  },
+  {
+    "cremDate": "2026-12-17",
+    "cremSeq": 31,
+    "objt": "B001",
+    "burnDate": 1797433200000,
+    "burnNo": null,
+    "burnChasu": "08",
+    "deadId": 1672473,
+    "thedead": {
+      "deadId": 1672473,
+      "deadName": "조세연",
+      "id": 1672473,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797433200000,
+      "burnChasu": "08",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797433200000,
+        "burnChasu": "08",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "8회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797433200000,
+      "cremSeq": 31
     }
   },
   {
