@@ -195517,10 +195517,10 @@
     "retDate": null
   },
   {
-    "deadId": "1672666",
+    "deadId": "1672621",
     "strDate": "2026-12-19",
-    "ensNo": null,
-    "deadName": "김대광",
+    "ensNo": "1추모의집-11실-개인단-02794",
+    "deadName": "김범수",
     "retDate": null
   },
   {
@@ -195535,6 +195535,13 @@
     "strDate": "2026-12-19",
     "ensNo": "1추모의집-64실-개인단-23158",
     "deadName": "김진곤",
+    "retDate": null
+  },
+  {
+    "deadId": "1672666",
+    "strDate": "2026-12-19",
+    "ensNo": "1추모의집-64실-개인단-23159",
+    "deadName": "김대광",
     "retDate": null
   }
 ]
