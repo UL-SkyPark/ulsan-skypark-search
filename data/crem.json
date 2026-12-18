@@ -169,6 +169,54 @@
   },
   {
     "cremDate": "2026-12-19",
+    "cremSeq": 12,
+    "objt": "A001",
+    "burnDate": 1797606000000,
+    "burnNo": null,
+    "burnChasu": "03",
+    "deadId": 1672654,
+    "thedead": {
+      "deadId": 1672654,
+      "deadName": "오영자",
+      "id": 1672654,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797606000000,
+      "burnChasu": "03",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797606000000,
+        "burnChasu": "03",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "3회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797606000000,
+      "cremSeq": 12
+    }
+  },
+  {
+    "cremDate": "2026-12-19",
     "cremSeq": 2,
     "objt": "A001",
     "burnDate": 1797606000000,
