@@ -841,6 +841,54 @@
   },
   {
     "cremDate": "2026-12-18",
+    "cremSeq": 23,
+    "objt": "B001",
+    "burnDate": 1797519600000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672438,
+    "thedead": {
+      "deadId": 1672438,
+      "deadName": "최갑연",
+      "id": 1672438,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600006",
+    "hwaBrazier": {
+      "burnDate": 1797519600000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797519600000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600006",
+      "name": "유택동산",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600006"
+      }
+    },
+    "id": {
+      "cremDate": 1797519600000,
+      "cremSeq": 23
+    }
+  },
+  {
+    "cremDate": "2026-12-18",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1797519600000,
