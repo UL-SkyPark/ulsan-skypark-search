@@ -334,5 +334,117 @@
       "cremDate": 1797692400000,
       "cremSeq": 6
     }
+  },
+  {
+    "cremDate": "2026-12-20",
+    "cremSeq": 7,
+    "objt": "A001",
+    "burnDate": 1797692400000,
+    "burnNo": "06",
+    "burnChasu": "02",
+    "deadId": 1672686,
+    "thedead": {
+      "deadId": 1672686,
+      "deadName": "하덕남",
+      "id": 1672686,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797692400000,
+      "burnChasu": "02",
+      "burnNo": "06",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "206",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1797692400000,
+        "burnChasu": "02",
+        "burnNo": "06"
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "2회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797692400000,
+      "cremSeq": 7
+    }
+  },
+  {
+    "cremDate": "2026-12-20",
+    "cremSeq": 8,
+    "objt": "A001",
+    "burnDate": 1797692400000,
+    "burnNo": "02",
+    "burnChasu": "02",
+    "deadId": 1672707,
+    "thedead": {
+      "deadId": 1672707,
+      "deadName": "류경화",
+      "id": 1672707,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600006",
+    "hwaBrazier": {
+      "burnDate": 1797692400000,
+      "burnChasu": "02",
+      "burnNo": "02",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "202",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1797692400000,
+        "burnChasu": "02",
+        "burnNo": "02"
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "2회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600006",
+      "name": "유택동산",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600006"
+      }
+    },
+    "id": {
+      "cremDate": 1797692400000,
+      "cremSeq": 8
+    }
   }
 ]
