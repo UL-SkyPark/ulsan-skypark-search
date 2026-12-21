@@ -411,17 +411,17 @@
       "burnDate": 1797778800000,
       "burnChasu": "06",
       "burnNo": "01",
-      "burnStatus": "1",
+      "burnStatus": "2",
       "burnStrTime": null,
       "burnEndTime": null,
       "waitRoom": "201",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "1",
-        "name": "접수",
+        "code": "2",
+        "name": "운구 중",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "1"
+          "code": "2"
         }
       },
       "id": {
@@ -467,17 +467,17 @@
       "burnDate": 1797778800000,
       "burnChasu": "04",
       "burnNo": "08",
-      "burnStatus": "3",
+      "burnStatus": "8",
       "burnStrTime": "10:29",
-      "burnEndTime": null,
+      "burnEndTime": "12:06",
       "waitRoom": "208",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "8",
+        "name": "화장 종료",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "8"
         }
       },
       "id": {
@@ -803,17 +803,17 @@
       "burnDate": 1797778800000,
       "burnChasu": "06",
       "burnNo": "07",
-      "burnStatus": "1",
+      "burnStatus": "2",
       "burnStrTime": null,
       "burnEndTime": null,
       "waitRoom": "207",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "1",
-        "name": "접수",
+        "code": "2",
+        "name": "운구 중",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "1"
+          "code": "2"
         }
       },
       "id": {
@@ -893,6 +893,102 @@
     "id": {
       "cremDate": 1797778800000,
       "cremSeq": 23
+    }
+  },
+  {
+    "cremDate": "2026-12-21",
+    "cremSeq": 24,
+    "objt": "A002",
+    "burnDate": 1797778800000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672657,
+    "thedead": {
+      "deadId": 1672657,
+      "deadName": "박송이사산",
+      "id": 1672657,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600006",
+    "hwaBrazier": {
+      "burnDate": 1797778800000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797778800000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A002",
+    "objtName": "사산아",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600006",
+      "name": "유택동산",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600006"
+      }
+    },
+    "id": {
+      "cremDate": 1797778800000,
+      "cremSeq": 24
+    }
+  },
+  {
+    "cremDate": "2026-12-21",
+    "cremSeq": 25,
+    "objt": "A002",
+    "burnDate": 1797778800000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672659,
+    "thedead": {
+      "deadId": 1672659,
+      "deadName": "이유진사산",
+      "id": 1672659,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600006",
+    "hwaBrazier": {
+      "burnDate": 1797778800000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797778800000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A002",
+    "objtName": "사산아",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600006",
+      "name": "유택동산",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600006"
+      }
+    },
+    "id": {
+      "cremDate": 1797778800000,
+      "cremSeq": 25
     }
   },
   {
