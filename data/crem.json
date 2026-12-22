@@ -497,6 +497,54 @@
   },
   {
     "cremDate": "2026-12-22",
+    "cremSeq": 18,
+    "objt": "A001",
+    "burnDate": 1797865200000,
+    "burnNo": null,
+    "burnChasu": "04",
+    "deadId": 1672765,
+    "thedead": {
+      "deadId": 1672765,
+      "deadName": "조정순",
+      "id": 1672765,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1797865200000,
+      "burnChasu": "04",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797865200000,
+        "burnChasu": "04",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "4회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1797865200000,
+      "cremSeq": 18
+    }
+  },
+  {
+    "cremDate": "2026-12-22",
     "cremSeq": 2,
     "objt": "A001",
     "burnDate": 1797865200000,
@@ -795,17 +843,17 @@
       "burnDate": 1797865200000,
       "burnChasu": "02",
       "burnNo": "06",
-      "burnStatus": "8",
+      "burnStatus": "9",
       "burnStrTime": "08:23",
       "burnEndTime": "09:43",
       "waitRoom": "206",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "8",
-        "name": "화장 종료",
+        "code": "9",
+        "name": "유골인도",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "8"
+          "code": "9"
         }
       },
       "id": {
@@ -851,17 +899,17 @@
       "burnDate": 1797865200000,
       "burnChasu": "02",
       "burnNo": "02",
-      "burnStatus": "8",
+      "burnStatus": "9",
       "burnStrTime": "08:27",
       "burnEndTime": "09:44",
       "waitRoom": "202",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "8",
-        "name": "화장 종료",
+        "code": "9",
+        "name": "유골인도",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "8"
+          "code": "9"
         }
       },
       "id": {
