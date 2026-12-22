@@ -1065,6 +1065,102 @@
   },
   {
     "cremDate": "2026-12-22",
+    "cremSeq": 27,
+    "objt": "B001",
+    "burnDate": 1797865200000,
+    "burnNo": null,
+    "burnChasu": "08",
+    "deadId": 1672810,
+    "thedead": {
+      "deadId": 1672810,
+      "deadName": "미상1번",
+      "id": 1672810,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797865200000,
+      "burnChasu": "08",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797865200000,
+        "burnChasu": "08",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "8회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797865200000,
+      "cremSeq": 27
+    }
+  },
+  {
+    "cremDate": "2026-12-22",
+    "cremSeq": 28,
+    "objt": "B001",
+    "burnDate": 1797865200000,
+    "burnNo": null,
+    "burnChasu": "08",
+    "deadId": 1672811,
+    "thedead": {
+      "deadId": 1672811,
+      "deadName": "미상2번",
+      "id": 1672811,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1797865200000,
+      "burnChasu": "08",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1797865200000,
+        "burnChasu": "08",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "8회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1797865200000,
+      "cremSeq": 28
+    }
+  },
+  {
+    "cremDate": "2026-12-22",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1797865200000,
