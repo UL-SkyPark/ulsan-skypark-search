@@ -195790,24 +195790,38 @@
     "retDate": null
   },
   {
-    "deadId": "1672828",
+    "deadId": "1672860",
     "strDate": "2026-12-24",
-    "ensNo": null,
-    "deadName": "장귀심",
+    "ensNo": "1추모의집-64실-개인단-23184",
+    "deadName": "황영우",
     "retDate": null
   },
   {
     "deadId": "1672847",
     "strDate": "2026-12-24",
-    "ensNo": null,
+    "ensNo": "2추모의집-01실-부부단-00003",
     "deadName": "김춘화",
     "retDate": null
   },
   {
-    "deadId": "1672860",
+    "deadId": "1672870",
     "strDate": "2026-12-24",
-    "ensNo": "1추모의집-64실-개인단-23184",
-    "deadName": "황영우",
+    "ensNo": "2추모의집-01실-부부단-00003",
+    "deadName": "최규진",
+    "retDate": null
+  },
+  {
+    "deadId": "1458870",
+    "strDate": "2026-12-24",
+    "ensNo": "2추모의집-01실-부부단-00004",
+    "deadName": "이영도",
+    "retDate": null
+  },
+  {
+    "deadId": "1672828",
+    "strDate": "2026-12-24",
+    "ensNo": "2추모의집-01실-부부단-00004",
+    "deadName": "장귀심",
     "retDate": null
   }
 ]
