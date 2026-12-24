@@ -523,17 +523,17 @@
       "burnDate": 1798038000000,
       "burnChasu": "04",
       "burnNo": "06",
-      "burnStatus": "3",
+      "burnStatus": "8",
       "burnStrTime": "10:25",
-      "burnEndTime": null,
+      "burnEndTime": "11:54",
       "waitRoom": "206",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "8",
+        "name": "화장 종료",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "8"
         }
       },
       "id": {
@@ -1149,6 +1149,54 @@
     "id": {
       "cremDate": 1798038000000,
       "cremSeq": 28
+    }
+  },
+  {
+    "cremDate": "2026-12-24",
+    "cremSeq": 29,
+    "objt": "B001",
+    "burnDate": 1798038000000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1672670,
+    "thedead": {
+      "deadId": 1672670,
+      "deadName": "이금춘",
+      "id": 1672670,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1798038000000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1798038000000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1798038000000,
+      "cremSeq": 29
     }
   },
   {
