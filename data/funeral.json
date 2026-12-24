@@ -7395,8 +7395,18 @@
     "dcGubun": "TCM1200002"
   },
   {
+    "deadId": "1672853",
+    "deadName": "윤희숙",
+    "dcGubun": "TCM1200001"
+  },
+  {
     "deadId": "1672871",
     "deadName": "임영진",
     "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1672902",
+    "deadName": "유재규",
+    "dcGubun": "TCM1200099"
   }
 ]
