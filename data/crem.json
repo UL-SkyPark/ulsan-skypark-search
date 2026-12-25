@@ -971,17 +971,17 @@
       "burnDate": 1798124400000,
       "burnChasu": "07",
       "burnNo": "07",
-      "burnStatus": "8",
+      "burnStatus": "9",
       "burnStrTime": "13:05",
       "burnEndTime": "13:52",
       "waitRoom": "207",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "8",
-        "name": "화장 종료",
+        "code": "9",
+        "name": "유골인도",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "8"
+          "code": "9"
         }
       },
       "id": {
@@ -1027,17 +1027,17 @@
       "burnDate": 1798124400000,
       "burnChasu": "07",
       "burnNo": "04",
-      "burnStatus": "3",
+      "burnStatus": "9",
       "burnStrTime": "13:05",
-      "burnEndTime": null,
+      "burnEndTime": "14:03",
       "waitRoom": "204",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "9",
+        "name": "유골인도",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "9"
         }
       },
       "id": {
