@@ -195902,13 +195902,6 @@
     "retDate": null
   },
   {
-    "deadId": "1672911",
-    "strDate": "2026-12-26",
-    "ensNo": null,
-    "deadName": "차복만",
-    "retDate": null
-  },
-  {
     "deadId": "1672868",
     "strDate": "2026-12-26",
     "ensNo": "1추모의집-53실-개인단-17510",
@@ -195920,6 +195913,13 @@
     "strDate": "2026-12-26",
     "ensNo": "1추모의집-64실-개인단-23193",
     "deadName": "여계란",
+    "retDate": null
+  },
+  {
+    "deadId": "1672911",
+    "strDate": "2026-12-26",
+    "ensNo": "1추모의집-64실-개인단-23194",
+    "deadName": "차복만",
     "retDate": null
   },
   {
