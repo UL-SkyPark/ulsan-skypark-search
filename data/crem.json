@@ -238,7 +238,7 @@
       "new": false
     },
     "applId": "*******",
-    "scatterPlace": "TMC0600099",
+    "scatterPlace": "TMC0600006",
     "hwaBrazier": {
       "burnDate": 1798297200000,
       "burnChasu": "02",
@@ -267,11 +267,11 @@
     "burnChasuName": "2회차",
     "scatterPlaceCode": {
       "basicCd": "TMC06",
-      "code": "TMC0600099",
-      "name": "반출",
+      "code": "TMC0600006",
+      "name": "유택동산",
       "id": {
         "basicCd": "TMC06",
-        "code": "TMC0600099"
+        "code": "TMC0600006"
       }
     },
     "id": {
@@ -333,6 +333,62 @@
     "id": {
       "cremDate": 1798297200000,
       "cremSeq": 6
+    }
+  },
+  {
+    "cremDate": "2026-12-27",
+    "cremSeq": 7,
+    "objt": "A001",
+    "burnDate": 1798297200000,
+    "burnNo": "04",
+    "burnChasu": "02",
+    "deadId": 1672993,
+    "thedead": {
+      "deadId": 1672993,
+      "deadName": "정희록",
+      "id": 1672993,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600001",
+    "hwaBrazier": {
+      "burnDate": 1798297200000,
+      "burnChasu": "02",
+      "burnNo": "04",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "204",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1798297200000,
+        "burnChasu": "02",
+        "burnNo": "04"
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "2회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600001",
+      "name": "추모의집",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600001"
+      }
+    },
+    "id": {
+      "cremDate": 1798297200000,
+      "cremSeq": 7
     }
   }
 ]
