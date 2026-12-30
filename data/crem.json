@@ -299,17 +299,17 @@
       "burnDate": 1798556400000,
       "burnChasu": "04",
       "burnNo": "09",
-      "burnStatus": "3",
+      "burnStatus": "8",
       "burnStrTime": "10:16",
-      "burnEndTime": null,
+      "burnEndTime": "11:36",
       "waitRoom": "209",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "8",
+        "name": "화장 종료",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "8"
         }
       },
       "id": {
@@ -355,17 +355,17 @@
       "burnDate": 1798556400000,
       "burnChasu": "04",
       "burnNo": "05",
-      "burnStatus": "3",
+      "burnStatus": "8",
       "burnStrTime": "10:19",
-      "burnEndTime": null,
+      "burnEndTime": "11:37",
       "waitRoom": "205",
       "burnStatusCode": {
         "basicCd": "BURN_STA",
-        "code": "3",
-        "name": "화장 시작",
+        "code": "8",
+        "name": "화장 종료",
         "id": {
           "basicCd": "BURN_STA",
-          "code": "3"
+          "code": "8"
         }
       },
       "id": {
@@ -933,6 +933,102 @@
     "id": {
       "cremDate": 1798556400000,
       "cremSeq": 24
+    }
+  },
+  {
+    "cremDate": "2026-12-30",
+    "cremSeq": 25,
+    "objt": "B001",
+    "burnDate": 1798556400000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1673092,
+    "thedead": {
+      "deadId": 1673092,
+      "deadName": "이기경",
+      "id": 1673092,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1798556400000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1798556400000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1798556400000,
+      "cremSeq": 25
+    }
+  },
+  {
+    "cremDate": "2026-12-30",
+    "cremSeq": 26,
+    "objt": "A001",
+    "burnDate": 1798556400000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1673076,
+    "thedead": {
+      "deadId": 1673076,
+      "deadName": "김순금",
+      "id": 1673076,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1798556400000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1798556400000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1798556400000,
+      "cremSeq": 26
     }
   },
   {
