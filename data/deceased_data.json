@@ -196098,13 +196098,6 @@
     "retDate": null
   },
   {
-    "deadId": "1673063",
-    "strDate": "2026-12-30",
-    "ensNo": null,
-    "deadName": "김종숙",
-    "retDate": null
-  },
-  {
     "deadId": "1673054",
     "strDate": "2026-12-30",
     "ensNo": "1추모의집-10실-개인단-02238",
@@ -196137,6 +196130,13 @@
     "strDate": "2026-12-30",
     "ensNo": "1추모의집-64실-개인단-23212",
     "deadName": "강형숙",
+    "retDate": null
+  },
+  {
+    "deadId": "1673063",
+    "strDate": "2026-12-30",
+    "ensNo": "1추모의집-64실-개인단-23213",
+    "deadName": "김종숙",
     "retDate": null
   }
 ]
