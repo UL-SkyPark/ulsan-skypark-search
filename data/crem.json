@@ -452,7 +452,7 @@
     "cremSeq": 17,
     "objt": "A001",
     "burnDate": 1798642800000,
-    "burnNo": null,
+    "burnNo": "01",
     "burnChasu": "06",
     "deadId": 1673079,
     "thedead": {
@@ -466,16 +466,24 @@
     "hwaBrazier": {
       "burnDate": 1798642800000,
       "burnChasu": "06",
-      "burnNo": null,
-      "burnStatus": null,
+      "burnNo": "01",
+      "burnStatus": "1",
       "burnStrTime": null,
       "burnEndTime": null,
-      "waitRoom": null,
-      "burnStatusCode": null,
+      "waitRoom": "201",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
       "id": {
         "burnDate": 1798642800000,
         "burnChasu": "06",
-        "burnNo": null
+        "burnNo": "01"
       }
     },
     "objtCode": "A001",
@@ -717,6 +725,54 @@
     "id": {
       "cremDate": 1798642800000,
       "cremSeq": 20
+    }
+  },
+  {
+    "cremDate": "2026-12-31",
+    "cremSeq": 21,
+    "objt": "A001",
+    "burnDate": 1798642800000,
+    "burnNo": null,
+    "burnChasu": "06",
+    "deadId": 1673105,
+    "thedead": {
+      "deadId": 1673105,
+      "deadName": "정춘북",
+      "id": 1673105,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1798642800000,
+      "burnChasu": "06",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1798642800000,
+        "burnChasu": "06",
+        "burnNo": null
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "6회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1798642800000,
+      "cremSeq": 21
     }
   },
   {
