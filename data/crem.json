@@ -110,5 +110,61 @@
       "cremDate": 1798815600000,
       "cremSeq": 2
     }
+  },
+  {
+    "cremDate": "2027-01-02",
+    "cremSeq": 3,
+    "objt": "A001",
+    "burnDate": 1798815600000,
+    "burnNo": "09",
+    "burnChasu": "01",
+    "deadId": 1673183,
+    "thedead": {
+      "deadId": 1673183,
+      "deadName": "정해임",
+      "id": 1673183,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600010",
+    "hwaBrazier": {
+      "burnDate": 1798815600000,
+      "burnChasu": "01",
+      "burnNo": "09",
+      "burnStatus": "1",
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": "209",
+      "burnStatusCode": {
+        "basicCd": "BURN_STA",
+        "code": "1",
+        "name": "접수",
+        "id": {
+          "basicCd": "BURN_STA",
+          "code": "1"
+        }
+      },
+      "id": {
+        "burnDate": 1798815600000,
+        "burnChasu": "01",
+        "burnNo": "09"
+      }
+    },
+    "objtCode": "A001",
+    "objtName": "시신",
+    "burnChasuName": "1회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600010",
+      "name": "시설내자연장",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600010"
+      }
+    },
+    "id": {
+      "cremDate": 1798815600000,
+      "cremSeq": 3
+    }
   }
 ]
