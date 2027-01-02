@@ -7575,8 +7575,18 @@
     "dcGubun": "TCM1200001"
   },
   {
+    "deadId": "1673207",
+    "deadName": "김상기",
+    "dcGubun": "TCM1200002"
+  },
+  {
     "deadId": "1673208",
     "deadName": "김필선",
+    "dcGubun": "TCM1200002"
+  },
+  {
+    "deadId": "1673209",
+    "deadName": "이희학",
     "dcGubun": "TCM1200002"
   }
 ]
