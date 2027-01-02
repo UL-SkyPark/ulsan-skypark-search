@@ -81602,13 +81602,6 @@
   },
   {
     "natDate": "2027-01-02",
-    "natNo": null,
-    "objt": "TFM1400001",
-    "deadId": "1673202",
-    "deadName": "JINCHUNJI"
-  },
-  {
-    "natDate": "2027-01-02",
     "natNo": "잔디장-2-11-0196",
     "objt": "TFM1400001",
     "deadId": "1673208",
@@ -81634,5 +81627,12 @@
     "objt": "TFM1400001",
     "deadId": "1673186",
     "deadName": "김순남"
+  },
+  {
+    "natDate": "2027-01-02",
+    "natNo": "잔디장-2-11-0200",
+    "objt": "TFM1400001",
+    "deadId": "1673202",
+    "deadName": "JINCHUNJI"
   }
 ]
