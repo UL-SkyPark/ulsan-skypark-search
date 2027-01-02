@@ -196259,10 +196259,10 @@
     "retDate": null
   },
   {
-    "deadId": "1673176",
+    "deadId": "1673207",
     "strDate": "2027-01-02",
     "ensNo": null,
-    "deadName": "전규진",
+    "deadName": "김상기",
     "retDate": null
   },
   {
@@ -196277,6 +196277,13 @@
     "strDate": "2027-01-02",
     "ensNo": "1추모의집-64실-개인단-23229",
     "deadName": "최진태",
+    "retDate": null
+  },
+  {
+    "deadId": "1673176",
+    "strDate": "2027-01-02",
+    "ensNo": "1추모의집-64실-개인단-23230",
+    "deadName": "전규진",
     "retDate": null
   }
 ]
