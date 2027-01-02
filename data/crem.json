@@ -937,6 +937,54 @@
   },
   {
     "cremDate": "2027-01-02",
+    "cremSeq": 25,
+    "objt": "B001",
+    "burnDate": 1798815600000,
+    "burnNo": null,
+    "burnChasu": "07",
+    "deadId": 1673194,
+    "thedead": {
+      "deadId": 1673194,
+      "deadName": "김석환",
+      "id": 1673194,
+      "new": false
+    },
+    "applId": "*******",
+    "scatterPlace": "TMC0600099",
+    "hwaBrazier": {
+      "burnDate": 1798815600000,
+      "burnChasu": "07",
+      "burnNo": null,
+      "burnStatus": null,
+      "burnStrTime": null,
+      "burnEndTime": null,
+      "waitRoom": null,
+      "burnStatusCode": null,
+      "id": {
+        "burnDate": 1798815600000,
+        "burnChasu": "07",
+        "burnNo": null
+      }
+    },
+    "objtCode": "B001",
+    "objtName": "개장유골",
+    "burnChasuName": "7회차",
+    "scatterPlaceCode": {
+      "basicCd": "TMC06",
+      "code": "TMC0600099",
+      "name": "반출",
+      "id": {
+        "basicCd": "TMC06",
+        "code": "TMC0600099"
+      }
+    },
+    "id": {
+      "cremDate": 1798815600000,
+      "cremSeq": 25
+    }
+  },
+  {
+    "cremDate": "2027-01-02",
     "cremSeq": 3,
     "objt": "A001",
     "burnDate": 1798815600000,
